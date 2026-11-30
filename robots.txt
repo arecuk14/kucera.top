@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kucera.top/sitemap.xml
+Sitemap: https://www.kucera.top/sitemap.xml

@@ -1,855 +1,375 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="blueprint">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Jindřich Kučera — konstruktér, student strojírenství</title>
-<meta name="description" content="Osobní web Jindřicha Kučery z Jilemnice. Student strojírenství (3D design a CNC) na VOŠ a SPŠ Jičín, konstruktér v TRANSPORTA Technology, certifikát CSWP v SolidWorks, praxe u CNC frézky. Píšu recenze na ČSFD jako Arecuk.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://kucera.top/">
-
+<title>Jindřich Kučera — tvorba výkresů, výkresová dokumentace a 3D modelování | Jilemnice</title>
+<meta name="description" content="Tvorba technických výkresů a výkresové dokumentace, 3D modelování v SolidWorks (CSWP), Advance Steel a PTC Creo. Jindřich Kučera, konstruktér a student strojírenství z Jilemnice. Ukázky výkresů v PDF.">
+<meta name="author" content="Jindřich Kučera">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://www.kucera.top/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://kucera.top/">
-<meta property="og:title" content="Jindřich Kučera — konstruktér, student strojírenství">
-<meta property="og:description" content="Student strojírenství z Jilemnice. Výkresová dokumentace v Advance Steel, modely v SolidWorks (CSWP), praxe u CNC frézky.">
-<meta property="og:image" content="https://kucera.top/nahled.png">
-
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="Jindřich Kučera">
+<meta property="og:url" content="https://www.kucera.top/">
+<meta property="og:title" content="Jindřich Kučera — tvorba výkresů a 3D modelování">
+<meta property="og:description" content="Výkresová dokumentace v Advance Steel, 3D modely v SolidWorks (CSWP) a PTC Creo, praxe u CNC frézky. Ukázky výkresů ke stažení v PDF.">
+<meta property="og:image" content="https://www.kucera.top/nahled2.png">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1387">
 <meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:url" content="https://kucera.top/">
-<meta property="twitter:title" content="Jindřich Kučera — konstruktér, student strojírenství">
-<meta property="twitter:description" content="Student strojírenství z Jilemnice. Výkresová dokumentace v Advance Steel, modely v SolidWorks (CSWP), praxe u CNC frézky.">
-<meta property="twitter:image" content="https://kucera.top/nahled.png">
-
+<meta property="twitter:url" content="https://www.kucera.top/">
+<meta property="twitter:title" content="Jindřich Kučera — tvorba výkresů a 3D modelování">
+<meta property="twitter:description" content="Výkresová dokumentace v Advance Steel, 3D modely v SolidWorks (CSWP) a PTC Creo, praxe u CNC frézky. Ukázky výkresů ke stažení v PDF.">
+<meta property="twitter:image" content="https://www.kucera.top/nahled2.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kucera.top/#website",
+      "url": "https://www.kucera.top/",
+      "name": "Jindřich Kučera",
+      "inLanguage": "cs",
+      "author": {"@id": "https://www.kucera.top/#person"}
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.kucera.top/#person",
+      "name": "Jindřich Kučera",
+      "url": "https://www.kucera.top/",
+      "image": "https://www.kucera.top/nahled2.png",
+      "jobTitle": "Konstruktér, student strojírenství",
+      "description": "Tvorba technických výkresů a výkresové dokumentace, 3D modelování v SolidWorks, Advance Steel a PTC Creo.",
+      "email": "mailto:jindrich@kucera.top",
+      "telephone": "+420731639882",
+      "address": {"@type": "PostalAddress", "addressLocality": "Jilemnice", "addressCountry": "CZ"},
+      "worksFor": {"@type": "Organization", "name": "TRANSPORTA Technology"},
+      "alumniOf": {"@type": "EducationalOrganization", "name": "VOŠ a SPŠ Jičín"},
+      "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "CSWP – Certified SOLIDWORKS Professional"},
+      "knowsAbout": ["Tvorba výkresů", "Technické výkresy", "Výkresová dokumentace", "Výrobní výkresy", "Výkresy sestav", "3D modelování", "Strojírenská konstrukce", "SolidWorks", "Advance Steel", "PTC Creo", "CNC programování", "CNC frézování"],
+      "knowsLanguage": ["cs", "en", "de"],
+      "sameAs": ["https://www.linkedin.com/in/jind%C5%99ich-ku%C4%8Dera/", "https://www.csfd.cz/uzivatel/963278-arecuk"]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Ukázka výkresů a technické dokumentace",
+      "url": "https://www.kucera.top/#vykresy",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "CreativeWork", "name": "Lamelová spojka – výkres sestavy", "url": "https://www.kucera.top/vykresy/lamelova-spojka.pdf", "image": "https://www.kucera.top/vykresy/nahledy/lamelova-spojka.jpg", "encodingFormat": "application/pdf", "author": {"@id": "https://www.kucera.top/#person"}}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "CreativeWork", "name": "Hřídel do cirkulárky – sestava, výrobní výkres a výpočty", "url": "https://www.kucera.top/vykresy/hridel-do-cirkularky.pdf", "image": "https://www.kucera.top/vykresy/nahledy/hridel-do-cirkularky.jpg", "encodingFormat": "application/pdf", "author": {"@id": "https://www.kucera.top/#person"}}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "CreativeWork", "name": "Svařenec – výkres svařované konstrukce", "url": "https://www.kucera.top/vykresy/svarenec.pdf", "image": "https://www.kucera.top/vykresy/nahledy/svarenec.jpg", "encodingFormat": "application/pdf", "author": {"@id": "https://www.kucera.top/#person"}}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "CreativeWork", "name": "Řemenice – výrobní výkres součásti", "url": "https://www.kucera.top/vykresy/remenice.pdf", "image": "https://www.kucera.top/vykresy/nahledy/remenice.jpg", "encodingFormat": "application/pdf", "author": {"@id": "https://www.kucera.top/#person"}}}
+      ]
+    }
+  ]
+}
+</script>
+<script>try{var t=localStorage.getItem('kucera-theme');if(t==='paper'||t==='blueprint')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --paper: #f5f2eb;
-    --paper2: #ece8de;
-    --ink: #1f1e1c;
-    --ink2: #4a4740;
-    --ink3: #858075;
-    --rule: #d6d0c3;
-    --red: #b23a22;
-    --serif: 'Source Serif 4', Georgia, serif;
-    --sans: 'IBM Plex Sans', system-ui, sans-serif;
-    --mono: 'IBM Plex Mono', ui-monospace, monospace;
-  }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-  a:hover { color: var(--red); text-decoration-color: var(--red); }
-
-  .page {
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 64px 32px 40px;
-    display: grid;
-    grid-template-columns: 270px 1fr;
-    gap: 72px;
-  }
-
-  /* ---------- LEFT COLUMN ---------- */
-  aside {
-    position: sticky;
-    top: 48px;
-    align-self: start;
-    font-size: 14px;
-  }
-
-  .name {
-    font-family: var(--serif);
-    font-size: 40px;
-    font-weight: 700;
-    line-height: 1.05;
-    letter-spacing: -0.01em;
-  }
-
-  .role {
-    margin-top: 12px;
-    color: var(--ink2);
-    font-size: 15px;
-    line-height: 1.45;
-  }
-
-  .side-block { margin-top: 32px; }
-
-  .side-block h3 {
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ink3);
-    padding-bottom: 6px;
-    border-bottom: 1px solid var(--rule);
-    margin-bottom: 10px;
-  }
-
-  .side-list { list-style: none; }
-  .side-list li { padding: 3px 0; }
-  .side-list .k { color: var(--ink3); display: inline-block; min-width: 70px; }
-
-  .lang { display: flex; justify-content: space-between; padding: 3px 0; }
-  .lang span:last-child { font-family: var(--mono); font-size: 13px; color: var(--ink2); }
-
-  .side-nav { list-style: none; }
-  .side-nav a { text-decoration: none; color: var(--ink2); display: block; padding: 2px 0; }
-  .side-nav a:hover { color: var(--red); }
-
-  /* ---------- MAIN ---------- */
-  main { min-width: 0; }
-
-  .intro {
-    font-family: var(--serif);
-    font-size: 21px;
-    line-height: 1.55;
-    color: var(--ink);
-    max-width: 640px;
-  }
-  .intro p + p { margin-top: 14px; }
-
-  section { margin-top: 64px; }
-
-  h2 {
-    font-family: var(--serif);
-    font-size: 26px;
-    font-weight: 600;
-    letter-spacing: -0.005em;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--ink);
-    margin-bottom: 8px;
-  }
-
-  .entry {
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    gap: 24px;
-    padding: 22px 0;
-    border-bottom: 1px solid var(--rule);
-  }
-  .entry:last-child { border-bottom: none; }
-
-  .when {
-    font-family: var(--mono);
-    font-size: 13px;
-    color: var(--ink2);
-    line-height: 1.5;
-    padding-top: 3px;
-  }
-  .when .now { color: var(--red); }
-
-  .entry h3 {
-    font-family: var(--sans);
-    font-size: 17px;
-    font-weight: 600;
-    line-height: 1.35;
-  }
-
-  .entry .where {
-    color: var(--ink2);
-    font-size: 15px;
-    margin-top: 2px;
-  }
-
-  .entry p {
-    margin-top: 10px;
-    color: var(--ink2);
-    font-size: 15px;
-  }
-
-  .entry ul {
-    margin-top: 10px;
-    padding-left: 18px;
-    color: var(--ink2);
-    font-size: 15px;
-  }
-  .entry ul li { padding: 2px 0; }
-  .entry ul li::marker { color: var(--ink3); }
-
-  .cert {
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-  }
-  .cert img {
-    width: 84px;
-    height: 84px;
-    flex-shrink: 0;
-    background: #fff;
-    padding: 5px;
-    border: 1px solid var(--rule);
-  }
-  .cert small { display: block; margin-top: 6px; font-size: 13px; color: var(--ink3); }
-
-  /* skills table */
-  .skills { width: 100%; border-collapse: collapse; font-size: 15px; }
-  .skills th, .skills td { text-align: left; vertical-align: top; padding: 14px 0; border-bottom: 1px solid var(--rule); }
-  .skills tr:last-child th, .skills tr:last-child td { border-bottom: none; }
-  .skills th { width: 174px; font-weight: 600; padding-right: 24px; }
-  .skills td { color: var(--ink2); }
-  .skills td b { color: var(--ink); font-weight: 500; }
-
-  /* film */
-  .film-text { color: var(--ink2); font-size: 16px; max-width: 640px; margin-top: 18px; }
-  .film-text p + p { margin-top: 12px; }
-
-  .links {
-    list-style: none;
-    margin-top: 20px;
-    border-top: 1px solid var(--rule);
-  }
-  .links li { border-bottom: 1px solid var(--rule); }
-  .links a {
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    padding: 11px 0;
-    text-decoration: none;
-  }
-  .links a span:last-child { font-family: var(--mono); font-size: 13px; color: var(--ink3); }
-  .links a:hover span:last-child { color: var(--red); }
-
-  /* activities */
-  .plain { list-style: none; margin-top: 10px; }
-  .plain li { padding: 12px 0; border-bottom: 1px solid var(--rule); color: var(--ink2); font-size: 15px; }
-  .plain li:last-child { border-bottom: none; }
-  .plain b { color: var(--ink); font-weight: 600; }
-
-  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
-
-
-  /* buttons */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font: 500 14px/1 var(--sans);
-    color: var(--ink);
-    background: transparent;
-    border: 1px solid var(--ink);
-    padding: 9px 14px;
-    cursor: pointer;
-    text-decoration: none;
-    transition: background .15s, color .15s;
-  }
-  .btn:hover, .btn:focus-visible { background: var(--ink); color: var(--paper); }
-  .btn-sm { font-size: 13px; padding: 6px 10px; }
-
-  /* drawings */
-  .dwg-intro { color: var(--ink2); font-size: 15px; margin-top: 14px; max-width: 640px; }
-  .dwg-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px 24px;
-    margin-top: 24px;
-  }
-  .dwg {
-    display: flex;
-    flex-direction: column;
-    border: 1px solid var(--rule);
-    background: #fbfaf6;
-  }
-  .dwg-thumb {
-    display: block;
-    border: 0;
-    border-bottom: 1px solid var(--rule);
-    padding: 0;
-    background: #fff;
-    cursor: zoom-in;
-    aspect-ratio: 900 / 636;
-    overflow: hidden;
-  }
-  .dwg-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
-  .dwg-thumb:hover img { transform: scale(1.03); }
-  .dwg-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
-  .dwg-body h3 { font-size: 17px; font-weight: 600; line-height: 1.3; }
-  .dwg-type { font-family: var(--mono); font-size: 12px; color: var(--ink3); margin-top: 3px; }
-  .dwg-body p { color: var(--ink2); font-size: 14px; margin-top: 10px; }
-  .dwg-meta {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 3px 14px;
-    font-size: 13px;
-    margin: 12px 0 16px;
-    padding-top: 10px;
-    border-top: 1px dashed var(--rule);
-  }
-  .dwg-meta dt { color: var(--ink3); }
-  .dwg-meta dd { color: var(--ink); }
-  .dwg .btn { margin-top: auto; align-self: flex-start; }
-
-  /* lightbox */
-  .lb {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background: #2a2926;
-    display: flex;
-    flex-direction: column;
-  }
-  .lb[hidden] { display: none; }
-  .lb-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 10px 16px;
-    background: var(--paper);
-    border-bottom: 1px solid var(--rule);
-  }
-  .lb-title { font-family: var(--serif); font-weight: 600; font-size: 18px; }
-  .lb-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  .lb-zoom { font-family: var(--mono); font-size: 13px; min-width: 52px; text-align: center; color: var(--ink2); }
-  .lb-body {
-    flex: 1;
-    overflow: auto;
-    padding: 24px;
-    -webkit-overflow-scrolling: touch;
-  }
-  .lb-pages { display: flex; flex-direction: column; align-items: center; gap: 20px; min-width: min-content; margin: 0 auto; }
-  .lb-pages canvas { background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,.4); display: block; }
-  .lb-msg { color: #ddd; font-family: var(--mono); font-size: 14px; text-align: center; padding: 40px 0; }
-  .lb-body iframe { width: 100%; height: 100%; border: 0; background: #fff; }
-  body.lb-open { overflow: hidden; }
-
-  footer {
-    max-width: 1080px;
-    margin: 40px auto 0;
-    padding: 20px 32px 40px;
-    display: flex;
-    justify-content: space-between;
-    gap: 16px;
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--ink3);
-    border-top: 1px solid var(--rule);
-  }
-
-  @media (max-width: 860px) {
-    .page { grid-template-columns: 1fr; gap: 40px; padding: 40px 20px 24px; }
-    aside { position: static; }
-    .side-nav-block { display: none; }
-    .entry { grid-template-columns: 1fr; gap: 4px; }
-    .skills th { display: block; width: auto; padding-bottom: 2px; border-bottom: none; }
-    .skills td { display: block; padding-top: 0; }
-    .cols { grid-template-columns: 1fr; }
-    .dwg-grid { grid-template-columns: 1fr; }
-    .lb-body { padding: 12px; }
-    .lb-title { font-size: 16px; width: 100%; }
-    .intro { font-size: 19px; }
-    footer { padding: 20px; flex-direction: column; }
-  }
-
-  @media print {
-    body { background: #fff; }
-    aside { position: static; }
-    .side-nav-block, .dwg .btn, .lb { display: none; }
-    section { break-inside: avoid-page; }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
+<body id="top">
+<header class="top" id="hdr"><div class="top-in">
+<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">JK</span><span class="brand-name">Jindřich Kučera</span></a>
+<nav class="nav-links" id="nav" aria-label="Na stránce">
+<a href="#praxe"><span>01</span>Praxe</a>
+<a href="#vykresy"><span>02</span>Výkresy</a>
+<a href="#vzdelani"><span>03</span>Vzdělání</a>
+<a href="#kurzy"><span>04</span>Kurzy</a>
+<a href="#dovednosti"><span>05</span>Dovednosti</a>
+<a href="#film"><span>06</span>Film</a>
+<a href="#aktivity"><span>07</span>Aktivity</a>
+</nav>
+<div class="seg" role="radiogroup" aria-label="Vzhled stránky">
+<label class="seg-opt"><input type="radio" name="theme" value="blueprint">Blueprint</label>
+<label class="seg-opt"><input type="radio" name="theme" value="paper">Papír</label>
+</div>
+<button class="btn btn-secondary btn-sm menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
 
-<div class="page">
+<main>
+<section class="hero wrap" aria-label="Úvod">
+<img class="hero-bp bp-img" src="vykresy/nahledy/lamelova-spojka.jpg" alt="" aria-hidden="true" width="900" height="636">
+<div class="hero-grid">
+<div class="hero-main">
+<div class="lbl hero-role">Konstruktér, student strojírenství<br>(3D design a CNC)</div>
+<div class="name-wrap">
+<div class="dim" aria-hidden="true"><i class="ar l"></i><span id="dim-val">0,0</span><i class="ar r"></i></div>
+<h1 class="name">Jindřich<br>Kučera</h1>
+</div>
+<div class="intro">
+<p>Studuji strojírenství se zaměřením na 3D design a CNC na VOŠ a SPŠ v Jičíně. Od října 2026 odpoledne brigádničím jako konstruktér v TRANSPORTA Technology, kde kreslím výkresovou dokumentaci do výroby v Advance Steel a upravuji modely v SolidWorks.</p>
+<p>Předtím jsem několik brigád strávil u CNC frézky v JINOVĚ. V prosinci 2025 jsem složil zkoušku CSWP. Ve volném čase píšu recenze na ČSFD.</p>
+</div>
+<div class="cta">
+<a class="btn btn-primary blueprint" href="mailto:jindrich@kucera.top"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>Napsat e-mail</a>
+<a class="btn btn-secondary" href="#vykresy">Ukázky výkresů →</a>
+</div>
+</div>
+<aside class="sheet blueprint" aria-label="Kontakt a jazyky">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="sheet-h"><span class="lbl">Kontakt</span></div>
+<dl class="kv">
+<div><dt>E-mail</dt><dd><a href="mailto:jindrich@kucera.top">jindrich@kucera.top</a></dd></div>
+<div><dt>Telefon</dt><dd><a href="tel:+420731639882">731 639 882</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jind%C5%99ich-ku%C4%8Dera/" target="_blank" rel="noopener">Jindřich Kučera</a></dd></div>
+<div><dt>Bydliště</dt><dd>Jilemnice<small>v týdnu internát Jičín</small></dd></div>
+</dl>
+<div class="sheet-h t"><span class="lbl">Jazyky</span></div>
+<ul class="langs">
+<li class="cefr-legend" aria-hidden="true"><span></span><span><b>A1</b><b>A2</b><b>B1</b><b>B2</b><b>C1</b><b>C2</b></span><span></span></li>
+<li><span>Čeština</span><span class="cefr" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="lv">rodilý</span></li>
+<li><span>Angličtina</span><span class="cefr" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><span class="lv">B1</span></li>
+<li><span>Němčina</span><span class="cefr" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span><span class="lv">A1</span></li>
+</ul>
+</aside>
+</div>
+</section>
 
-  <aside>
-    <div class="name">Jindřich<br>Kučera</div>
-    <div class="role">Konstruktér, student strojírenství<br>(3D design a CNC)</div>
+<section class="sec wrap" id="praxe">
+<div class="sec-head"><span class="balloon">01</span><h2>Praxe</h2><span class="sec-rule"></span></div>
+<div class="gantt" id="gantt" aria-hidden="true"></div>
+<div class="jobs">
+<article class="job is-now" data-job="transporta">
+<div class="job-when"><span class="live" aria-hidden="true"></span>10/2026 – dosud</div>
+<div><h3>Konstruktér</h3><div class="job-where">TRANSPORTA Technology s.r.o.</div></div>
+<ul class="job-tasks">
+<li>Výkresová dokumentace do výroby v Autodesk Advance Steel</li>
+<li>Úpravy modelů v SolidWorks</li>
+</ul>
+</article>
+<article class="job" data-job="jinova">
+<div class="job-when">07–08/2025<br>05, 07, 08/2026</div>
+<div><h3>Operátor CNC frézky, administrativa, údržba</h3><div class="job-where">JINOVA, s.r.o.</div></div>
+<ul class="job-tasks">
+<li>Upínání obrobků a nástrojů, příprava programu pro spuštění CNC frézky</li>
+<li>Čtení výkresové dokumentace</li>
+<li>Kontrola a měření výrobků mikrometry a kalibry</li>
+<li>Pískování obrobků a polotovarů</li>
+<li>Zápis pracovních výkazů do systému Byznys</li>
+<li>Údržba: úhlová bruska, nátěry, údržba areálu</li>
+</ul>
+</article>
+<article class="job" data-job="agrojilm">
+<div class="job-when">08/2024<br>07/2025</div>
+<div><h3>Technický pracovník – údržba a stavba ohradníků</h3><div class="job-where">AGROJILM, s.r.o.</div></div>
+<ul class="job-tasks">
+<li>Stavba elektrických ohradníků pro živočišnou výrobu, opravy stávajících</li>
+<li>Kácení a pořez stromů motorovou pilou včetně její údržby</li>
+<li>Štípání dřeva, práce s křovinořezem (struna i mačeta)</li>
+</ul>
+</article>
+<article class="job" data-job="delfi">
+<div class="job-when">07–08/2024</div>
+<div><h3>Pracovník údržby a výroby</h3><div class="job-where">DELFI REHAB spol. s r.o.</div></div>
+<ul class="job-tasks">
+<li>Natírání a broušení povrchů</li>
+<li>Manipulace s materiálem, řezání polotovarů</li>
+<li>Kontrola a měření výrobků</li>
+</ul>
+</article>
+</div>
+</section>
 
-    <div class="side-block">
-      <h3>Kontakt</h3>
-      <ul class="side-list">
-        <li><span class="k">E-mail</span><a href="mailto:jindrich@kucera.top">jindrich@kucera.top</a></li>
-        <li><span class="k">Telefon</span><a href="tel:+420731639882">731 639 882</a></li>
-        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/jind%C5%99ich-ku%C4%8Dera/" target="_blank" rel="noopener">Jindřich Kučera</a></li>
-        <li><span class="k">Bydliště</span>Jilemnice<br><span class="k"></span>v týdnu internát Jičín</li>
-      </ul>
-    </div>
+<section class="sec wrap" id="vykresy">
+<div class="sec-head"><span class="balloon">02</span><h2>Ukázka výkresů a technické dokumentace</h2><span class="sec-rule"></span></div>
+<p class="sec-lede">Výkresy ze školních projektů na SPŠ Jičín. Po kliknutí se výkres otevře přímo tady, můžete ho přiblížit nebo stáhnout jako PDF.</p>
+<div class="dwg-grid">
+<article class="dwg blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<button class="dwg-thumb" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka" aria-label="Zobrazit výkres: Lamelová spojka"><img class="bp-img" src="vykresy/nahledy/lamelova-spojka.jpg" alt="Náhled výkresu Lamelová spojka" loading="lazy" width="900" height="636"><span class="zoom" aria-hidden="true">Zobrazit výkres ↗</span></button>
+<div class="dwg-body">
+<h3>Lamelová spojka</h3>
+<div class="lbl">výkres sestavy · 2 strany</div>
+<p>Řez A-A, detailní pohledy, rozložený pohled a kusovník s 15 položkami.</p>
+<dl class="tb">
+<div><dt>Měřítko</dt><dd>1:1 (pohledy 1:2, detaily 2:1)</dd></div>
+<div><dt>Formát</dt><dd>A2</dd></div>
+<div><dt>Software</dt><dd>SolidWorks</dd></div>
+<div><dt>Datum</dt><dd>10/2026</dd></div>
+</dl>
+<button class="btn btn-secondary btn-sm" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka">Zobrazit výkres</button>
+</div>
+</article>
+<article class="dwg blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<button class="dwg-thumb" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky" aria-label="Zobrazit výkres: Hřídel do cirkulárky"><img class="bp-img" src="vykresy/nahledy/hridel-do-cirkularky.jpg" alt="Náhled výkresu Hřídel do cirkulárky" loading="lazy" width="900" height="636"><span class="zoom" aria-hidden="true">Zobrazit výkres ↗</span></button>
+<div class="dwg-body">
+<h3>Hřídel do cirkulárky</h3>
+<div class="lbl">sestava, výrobní výkres, výpočty · 5 stran</div>
+<p>Sestava hřídele s pilovým kotoučem a řemenicí, výrobní výkres hřídele a výpočty: minimální průměr hřídele, drážka pro pero, tepelné prodloužení a řemenový převod pro motor 5,5 kW.</p>
+<dl class="tb">
+<div><dt>Měřítko</dt><dd>sestava 1:2, hřídel 1:1</dd></div>
+<div><dt>Materiál</dt><dd>11 600</dd></div>
+<div><dt>Software</dt><dd>PTC Creo</dd></div>
+<div><dt>Datum</dt><dd>03/2026</dd></div>
+</dl>
+<button class="btn btn-secondary btn-sm" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky">Zobrazit výkres</button>
+</div>
+</article>
+<article class="dwg blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<button class="dwg-thumb" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec" aria-label="Zobrazit výkres: Svařenec"><img class="bp-img" src="vykresy/nahledy/svarenec.jpg" alt="Náhled výkresu Svařenec" loading="lazy" width="900" height="636"><span class="zoom" aria-hidden="true">Zobrazit výkres ↗</span></button>
+<div class="dwg-body">
+<h3>Svařenec</h3>
+<div class="lbl">svařovaná konstrukce · 6 stran</div>
+<p>Výkres svařence, výrobní výkresy tří plechových dílů a pevnostní kontrola obvodového a bočního svaru (MIG).</p>
+<dl class="tb">
+<div><dt>Měřítko</dt><dd>1:1 (spodní deska 2:1)</dd></div>
+<div><dt>Formát</dt><dd>A3, A4</dd></div>
+<div><dt>Materiál</dt><dd>S235JRG1</dd></div>
+<div><dt>Software</dt><dd>SolidWorks</dd></div>
+<div><dt>Datum</dt><dd>09/2026</dd></div>
+</dl>
+<button class="btn btn-secondary btn-sm" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec">Zobrazit výkres</button>
+</div>
+</article>
+<article class="dwg blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<button class="dwg-thumb" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice" aria-label="Zobrazit výkres: Řemenice"><img class="bp-img" src="vykresy/nahledy/remenice.jpg" alt="Náhled výkresu Řemenice" loading="lazy" width="900" height="636"><span class="zoom" aria-hidden="true">Zobrazit výkres ↗</span></button>
+<div class="dwg-body">
+<h3>Řemenice</h3>
+<div class="lbl">výrobní výkres součásti · 1 strana</div>
+<p>Třídrážková řemenice pro klínové řemeny profilu A. Řez, detail drážky, tolerance, drsnosti a házení.</p>
+<dl class="tb">
+<div><dt>Měřítko</dt><dd>1:2</dd></div>
+<div><dt>Formát</dt><dd>A3</dd></div>
+<div><dt>Materiál</dt><dd>S355J2 (11 523)</dd></div>
+<div><dt>Software</dt><dd>SolidWorks</dd></div>
+<div><dt>Datum</dt><dd>01/2026</dd></div>
+</dl>
+<button class="btn btn-secondary btn-sm" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice">Zobrazit výkres</button>
+</div>
+</article>
+</div>
+</section>
 
-    <div class="side-block">
-      <h3>Jazyky</h3>
-      <div class="lang"><span>Čeština</span><span>rodilý</span></div>
-      <div class="lang"><span>Angličtina</span><span>B1</span></div>
-      <div class="lang"><span>Němčina</span><span>A1</span></div>
-    </div>
-
-    <div class="side-block side-nav-block">
-      <h3>Na stránce</h3>
-      <ul class="side-nav">
-        <li><a href="#praxe">Praxe</a></li>
-        <li><a href="#vykresy">Ukázky výkresů</a></li>
-        <li><a href="#vzdelani">Vzdělání</a></li>
-        <li><a href="#kurzy">Kurzy a certifikáty</a></li>
-        <li><a href="#dovednosti">Dovednosti</a></li>
-        <li><a href="#film">Filmy a recenze</a></li>
-        <li><a href="#aktivity">Aktivity a zájmy</a></li>
-      </ul>
-    </div>
-  </aside>
-
-  <main>
-
-    <div class="intro">
-      <p>Studuji strojírenství se zaměřením na 3D design a CNC na VOŠ a SPŠ v Jičíně. Od října 2026 pracuji jako konstruktér v TRANSPORTA Technology, kde kreslím výkresovou dokumentaci do výroby v Advance Steel a upravuji modely v SolidWorks.</p>
-      <p>Předtím jsem několik brigád strávil u CNC frézky v JINOVĚ. V prosinci 2025 jsem složil zkoušku CSWP. Ve volném čase píšu recenze na ČSFD.</p>
-    </div>
-
-    <!-- PRAXE -->
-    <section id="praxe">
-      <h2>Praxe</h2>
-
-      <div class="entry">
-        <div class="when">10/2026 – <span class="now">dosud</span></div>
-        <div>
-          <h3>Konstruktér</h3>
-          <div class="where">TRANSPORTA Technology s.r.o.</div>
-          <ul>
-            <li>Výkresová dokumentace do výroby v Autodesk Advance Steel</li>
-            <li>Úpravy modelů v SolidWorks</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">08/2025<br>05, 07, 08/2026</div>
-        <div>
-          <h3>Operátor CNC frézky, administrativa, údržba</h3>
-          <div class="where">JINOVA, s.r.o.</div>
-          <ul>
-            <li>Upínání obrobků a nástrojů, příprava programu pro spuštění CNC frézky</li>
-            <li>Čtení výkresové dokumentace</li>
-            <li>Kontrola a měření výrobků mikrometry a kalibry</li>
-            <li>Pískování obrobků a polotovarů</li>
-            <li>Zápis pracovních výkazů do systému Byznys</li>
-            <li>Údržba: úhlová bruska, nátěry, údržba areálu</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">08/2024<br>07/2025</div>
-        <div>
-          <h3>Technický pracovník – údržba a stavba ohradníků</h3>
-          <div class="where">AGROJILM, s.r.o.</div>
-          <ul>
-            <li>Stavba elektrických ohradníků pro živočišnou výrobu, opravy stávajících</li>
-            <li>Kácení a pořez stromů motorovou pilou včetně její údržby</li>
-            <li>Štípání dřeva, práce s křovinořezem (struna i mačeta)</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">07/2024</div>
-        <div>
-          <h3>Pracovník údržby a výroby</h3>
-          <div class="where">DELFI REHAB spol. s r.o.</div>
-          <ul>
-            <li>Natírání a broušení povrchů</li>
-            <li>Manipulace s materiálem, řezání polotovarů</li>
-            <li>Kontrola a měření výrobků</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- VÝKRESY -->
-    <section id="vykresy">
-      <h2>Ukázka výkresů a technické dokumentace</h2>
-      <p class="dwg-intro">Výkresy ze školních projektů na SPŠ Jičín. Po kliknutí se výkres otevře přímo tady, můžete ho přiblížit nebo stáhnout jako PDF.</p>
-      <div class="dwg-grid">
-        <article class="dwg">
-          <button class="dwg-thumb" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka" aria-label="Zobrazit výkres: Lamelová spojka">
-            <img src="vykresy/nahledy/lamelova-spojka.jpg" alt="Náhled výkresu Lamelová spojka" loading="lazy" width="900" height="636">
-          </button>
-          <div class="dwg-body">
-            <h3>Lamelová spojka</h3>
-            <div class="dwg-type">výkres sestavy · 2 strany</div>
-            <p>Řez A-A, detailní pohledy, rozložený pohled a kusovník s 15 položkami.</p>
-            <dl class="dwg-meta">
-            <dt>Měřítko</dt><dd>1:1 (pohledy 1:2, detaily 2:1)</dd>
-            <dt>Formát</dt><dd>A2</dd>
-            <dt>Software</dt><dd>SolidWorks</dd>
-            <dt>Datum</dt><dd>10/2026</dd>
-            </dl>
-            <button class="btn btn-sm" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka">Zobrazit výkres</button>
-          </div>
-        </article>
-        <article class="dwg">
-          <button class="dwg-thumb" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky" aria-label="Zobrazit výkres: Hřídel do cirkulárky">
-            <img src="vykresy/nahledy/hridel-do-cirkularky.jpg" alt="Náhled výkresu Hřídel do cirkulárky" loading="lazy" width="900" height="636">
-          </button>
-          <div class="dwg-body">
-            <h3>Hřídel do cirkulárky</h3>
-            <div class="dwg-type">sestava, výrobní výkres, výpočty · 5 stran</div>
-            <p>Sestava hřídele s pilovým kotoučem a řemenicí, výrobní výkres hřídele a výpočty: minimální průměr hřídele, drážka pro pero, tepelné prodloužení a řemenový převod pro motor 5,5 kW.</p>
-            <dl class="dwg-meta">
-            <dt>Měřítko</dt><dd>sestava 1:2, hřídel 1:1</dd>
-            <dt>Materiál</dt><dd>11 600</dd>
-            <dt>Software</dt><dd>PTC Creo</dd>
-            <dt>Datum</dt><dd>03/2026</dd>
-            </dl>
-            <button class="btn btn-sm" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky">Zobrazit výkres</button>
-          </div>
-        </article>
-        <article class="dwg">
-          <button class="dwg-thumb" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec" aria-label="Zobrazit výkres: Svařenec">
-            <img src="vykresy/nahledy/svarenec.jpg" alt="Náhled výkresu Svařenec" loading="lazy" width="900" height="636">
-          </button>
-          <div class="dwg-body">
-            <h3>Svařenec</h3>
-            <div class="dwg-type">svařovaná konstrukce · 6 stran</div>
-            <p>Výkres svařence, výrobní výkresy tří plechových dílů a pevnostní kontrola obvodového a bočního svaru (MIG).</p>
-            <dl class="dwg-meta">
-            <dt>Měřítko</dt><dd>1:1 (spodní deska 2:1)</dd>
-            <dt>Formát</dt><dd>A3, A4</dd>
-            <dt>Materiál</dt><dd>S235JRG1</dd>
-            <dt>Software</dt><dd>SolidWorks</dd>
-            <dt>Datum</dt><dd>09/2026</dd>
-            </dl>
-            <button class="btn btn-sm" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec">Zobrazit výkres</button>
-          </div>
-        </article>
-        <article class="dwg">
-          <button class="dwg-thumb" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice" aria-label="Zobrazit výkres: Řemenice">
-            <img src="vykresy/nahledy/remenice.jpg" alt="Náhled výkresu Řemenice" loading="lazy" width="900" height="636">
-          </button>
-          <div class="dwg-body">
-            <h3>Řemenice</h3>
-            <div class="dwg-type">výrobní výkres součásti · 1 strana</div>
-            <p>Třídrážková řemenice pro klínové řemeny profilu A. Řez, detail drážky, tolerance, drsnosti a házení.</p>
-            <dl class="dwg-meta">
-            <dt>Měřítko</dt><dd>1:2</dd>
-            <dt>Formát</dt><dd>A3</dd>
-            <dt>Materiál</dt><dd>S355J2 (11 523)</dd>
-            <dt>Software</dt><dd>SolidWorks</dd>
-            <dt>Datum</dt><dd>01/2026</dd>
-            </dl>
-            <button class="btn btn-sm" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice">Zobrazit výkres</button>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- VZDĚLÁNÍ -->
-    <section id="vzdelani">
-      <h2>Vzdělání</h2>
-
-      <div class="entry">
-        <div class="when">2024 – <span class="now">dosud</span></div>
-        <div>
-          <h3>Vyšší odborná škola a Střední průmyslová škola Jičín</h3>
-          <div class="where">Strojírenství – 3D design a CNC</div>
-          <p>Návrh strojů a mechanických systémů, provoz CNC strojů a jejich programování. Teorie i praxe.</p>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">2020 – 2024</div>
-        <div>
-          <h3>Gymnázium, SOŠ a SZŠ Jilemnice</h3>
-          <div class="where">Osmileté všeobecné gymnázium</div>
-          <p>Široký základ z matematiky, přírodních věd, humanitních předmětů a jazyků. Pak jsem se rozhodl pro technický směr a přešel na průmyslovku.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- KURZY -->
-    <section id="kurzy">
-      <h2>Kurzy a certifikáty</h2>
-
-      <div class="entry">
-        <div class="when">01/2026</div>
-        <div>
-          <h3>Řidičské oprávnění skupiny B</h3>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">12/2025</div>
-        <div class="cert">
-          <div>
-            <h3>CSWP – Certified SOLIDWORKS Professional</h3>
-            <p>Zkouška potvrzující pokročilé dovednosti v SolidWorks: díly, sestavy, výkresy.</p>
-            <small>QR kód vede na ověření certifikátu.</small>
-          </div>
-          <img src="./CSWP.png" alt="QR kód pro ověření certifikátu CSWP">
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">2024 – 2026<br>(říjen–duben)</div>
-        <div>
-          <h3>Kurz vaření evropské a asijské kuchyně</h3>
-          <p>Základy vaření, od rohlíků přes italskou pizzu až po polévku Pho Bo.</p>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="when">01/2023</div>
-        <div>
-          <h3>Workshop Faketicky – A-filmteens</h3>
-          <p>Techniky a přístupy k filmovému natáčení, praktická cvičení i přednášky.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- DOVEDNOSTI -->
-    <section id="dovednosti">
-      <h2>Dovednosti</h2>
-      <table class="skills">
-        <tr>
-          <th>CAD</th>
-          <td><b>SolidWorks</b> – středně pokročilý (CSWP). <b>PTC Creo</b> a <b>Advance Steel</b> – základy, výrobní dokumentace strojních součástí. Jednodušší věci i v Tinkercadu.</td>
-        </tr>
-        <tr>
-          <th>CAM a CNC</th>
-          <td><b>SinuTrain</b> (Siemens, ShopTurn) a <b>SolidCAM</b> – střední znalost. Z praxe obsluha CNC frézky a řídicí systém Heidenhain.</td>
-        </tr>
-        <tr>
-          <th>3D tisk</th>
-          <td>Příprava modelů, tisk a opravy tiskáren <b>Průša Mini</b> a <b>Bambu Lab X1 Carbon</b>.</td>
-        </tr>
-        <tr>
-          <th>Měření</th>
-          <td>Mikrometry, kalibry, kontrola podle výkresu.</td>
-        </tr>
-        <tr>
-          <th>Kancelář</th>
-          <td>Word, Excel (základy), ERP systém Byznys.</td>
-        </tr>
-        <tr>
-          <th>AI nástroje</th>
-          <td>Běžně pracuji s ChatGPT, Google Gemini a Claude.</td>
-        </tr>
-        <tr>
-          <th>Ostatní</th>
-          <td>Umím komunikovat se zákazníky. Rychle se učím nové věci a z chyb se poučím bez paniky.</td>
-        </tr>
-      </table>
-    </section>
-
-    <!-- FILM -->
-    <section id="film">
-      <h2>Filmy a recenze</h2>
-      <div class="film-text">
-        <p>Od malička mě bavilo psát a skládat slova do ucelených textů. Na intru jsem propadl filmům a seriálům a začal psát vlastní recenze na ČSFD. Nejde mi o sbírání bodů, chci, aby text měl nějakou přidanou hodnotu, ať už vtipem, nebo detaily, a třeba někoho navedl k filmu, který by jinak minul.</p>
-        <p>Vyzkoušel jsem si i druhou stranu: ve škole jsem natočil krátký film a v lednu 2023 jsem byl na workshopu Faketicky od A-filmteens.</p>
-      </div>
-      <ul class="links">
-        <li><a href="https://www.csfd.cz/uzivatel/963278-arecuk" target="_blank" rel="noopener"><span>Profil na ČSFD</span><span>arecuk ↗</span></a></li>
-        <li><a href="https://www.csfd.cz/film/1846378-za-tajemnymi-misty/prehled/" target="_blank" rel="noopener"><span>Můj krátký film <em>Za tajemnými místy</em></span><span>csfd.cz ↗</span></a></li>
-      </ul>
-    </section>
-
-    <!-- AKTIVITY -->
-    <section id="aktivity">
-      <h2>Aktivity a dobrovolnictví</h2>
-      <ul class="plain">
-        <li><b>Skaut</b> – sedm let v oddíle, akce jako Obrok, Žirafa a další.</li>
-        <li><b>Srandahry</b> – opakovaně jsem pomáhal s organizací a přípravou her.</li>
-        <li><b>HBH – Hry bez hranic</b> – dlouhodobě, prodej ve stánku a práce na stanovištích.</li>
-        <li><b>Čistá řeka Jizera</b> – sběr odpadu kolem řeky.</li>
-        <li><b>ČMELÁK</b> – několikrát údržba louky na podporu biodiverzity.</li>
-        <li><b>100 let jilemnické nemocnice</b> – příprava a výzdoba areálu na oslavy.</li>
-        <li><b>SKI Jilemnice</b> – pět let tréninků a závodů v běžeckém lyžování.</li>
-        <li><b>Třídní web</b> – správa a obsah webu comamezaukoly.kvalitne.cz.</li>
-        <li><b>Podcasty</b> – poslouchám hlavně politiku, vědu, byznys a stavebnictví.<br><a class="btn btn-sm" href="podcasty.html" style="margin-top:8px">Seznam podcastů, které poslouchám →</a></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Zájmy</h2>
-      <div class="cols">
-        <ul class="plain">
-          <li><b>Kolo</b> – rád objevuji nové trasy.</li>
-          <li><b>Lyže</b> – běžky po Krkonoších, sjezdovky pro radost.</li>
-          <li><b>Lední hokej</b></li>
-        </ul>
-        <ul class="plain">
-          <li><b>Filmy a seriály</b> – viz výše.</li>
-          <li><b>Deskové a počítačové hry</b></li>
-          <li><b>Vaření a pečení</b></li>
-        </ul>
-      </div>
-    </section>
-
-  </main>
+<div class="split wrap">
+<section class="sec" id="vzdelani">
+<div class="sec-head"><span class="balloon">03</span><h2>Vzdělání</h2><span class="sec-rule"></span></div>
+<div class="rows">
+<div class="row">
+<div class="row-when">2024 – <span class="now">dosud</span></div>
+<div><h3>Vyšší odborná škola a Střední průmyslová škola Jičín</h3><div class="where">Strojírenství – 3D design a CNC</div><p>Návrh strojů a mechanických systémů, provoz CNC strojů a jejich programování. Teorie i praxe.</p></div>
+</div>
+<div class="row">
+<div class="row-when">2020 – 2024</div>
+<div><h3>Gymnázium, SOŠ a SZŠ Jilemnice</h3><div class="where">Osmileté všeobecné gymnázium</div><p>Široký základ z matematiky, přírodních věd, humanitních předmětů a jazyků. Pak jsem se rozhodl pro technický směr a přešel na průmyslovku.</p></div>
+</div>
+</div>
+</section>
+<section class="sec" id="kurzy">
+<div class="sec-head"><span class="balloon">04</span><h2>Kurzy a certifikáty</h2><span class="sec-rule"></span></div>
+<div class="rows">
+<div class="row">
+<div class="row-when">01/2026</div>
+<div><h3>Řidičské oprávnění skupiny B</h3></div>
+</div>
+<div class="row">
+<div class="row-when">12/2025</div>
+<div class="cert">
+<div><h3>CSWP – Certified SOLIDWORKS Professional</h3><p>Zkouška potvrzující pokročilé dovednosti v SolidWorks: díly, sestavy, výkresy.</p><small>QR kód vede na ověření certifikátu.</small></div>
+<div class="qr blueprint"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><img src="CSWP.png" alt="QR kód pro ověření certifikátu CSWP" width="90" height="90"></div>
+</div>
+</div>
+<div class="row">
+<div class="row-when">2024 – 2026<br>(říjen–duben)</div>
+<div><h3>Kurz vaření evropské a asijské kuchyně</h3><p>Základy vaření, od rohlíků přes italskou pizzu až po polévku Pho Bo.</p></div>
+</div>
+<div class="row">
+<div class="row-when">01/2023</div>
+<div><h3>Workshop Faketicky – A-filmteens</h3><p>Techniky a přístupy k filmovému natáčení, praktická cvičení i přednášky.</p></div>
+</div>
+</div>
+</section>
 </div>
 
-<footer>
-  <span>Jindřich Kučera · Jilemnice</span>
-  <span>aktualizováno 11/2026</span>
+<section class="sec wrap" id="dovednosti">
+<div class="sec-head"><span class="balloon">05</span><h2>Dovednosti</h2><span class="sec-rule"></span></div>
+<div class="cells blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="cell s2"><h3>CAD</h3><p><b>SolidWorks</b> – středně pokročilý (CSWP). <b>PTC Creo</b> a <b>Advance Steel</b> – základy, výrobní dokumentace strojních součástí. Jednodušší věci i v Tinkercadu.</p></div>
+<div class="cell"><h3>CAM a CNC</h3><p><b>SinuTrain</b> (Siemens, ShopTurn) a <b>SolidCAM</b> – střední znalost. Z praxe obsluha CNC frézky a řídicí systém Heidenhain.</p></div>
+<div class="cell"><h3>3D tisk</h3><p>Příprava modelů, tisk a opravy tiskáren <b>Průša Mini</b> a <b>Bambu Lab X1 Carbon</b>.</p></div>
+<div class="cell"><h3>Měření</h3><p>Mikrometry, kalibry, kontrola podle výkresu.</p></div>
+<div class="cell"><h3>Kancelář</h3><p>Word, Excel (základy), ERP systém Byznys.</p></div>
+<div class="cell"><h3>AI nástroje</h3><p>Běžně pracuji s ChatGPT, Google Gemini a Claude.</p></div>
+<div class="cell s2"><h3>Ostatní</h3><p>Umím komunikovat se zákazníky. Rychle se učím nové věci a z chyb se poučím bez paniky.</p></div>
+</div>
+</section>
+
+<section class="sec wrap" id="film">
+<div class="sec-head"><span class="balloon">06</span><h2>Filmy a recenze</h2><span class="sec-rule"></span></div>
+<div class="film">
+<div class="film-text">
+<p>Od malička mě bavilo psát a skládat slova do ucelených textů. Na intru jsem propadl filmům a seriálům a začal psát vlastní recenze na ČSFD. Nejde mi o sbírání bodů, chci, aby text měl nějakou přidanou hodnotu, ať už vtipem, nebo detaily, a třeba někoho navedl k filmu, který by jinak minul.</p>
+<p>Vyzkoušel jsem si i druhou stranu: ve škole jsem natočil krátký film a v lednu 2023 jsem byl na workshopu Faketicky od A-filmteens.</p>
+</div>
+<ul class="links">
+<li><a href="https://www.csfd.cz/uzivatel/963278-arecuk" target="_blank" rel="noopener"><span class="t">Profil na ČSFD</span><span class="u">arecuk ↗</span></a></li>
+<li><a href="https://www.csfd.cz/film/1846378-za-tajemnymi-misty/prehled/" target="_blank" rel="noopener"><span class="t">Můj krátký film <em>Za tajemnými místy</em></span><span class="u">csfd.cz ↗</span></a></li>
+</ul>
+</div>
+</section>
+
+<section class="sec wrap" id="aktivity">
+<div class="sec-head"><span class="balloon">07</span><h2>Aktivity a dobrovolnictví</h2><span class="sec-rule"></span></div>
+<div class="cells acts blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="cell"><h3>Skaut</h3><p>Sedm let v oddíle, akce jako Obrok, Žirafa a další.</p></div>
+<div class="cell"><h3>Srandahry</h3><p>Opakovaně jsem pomáhal s organizací a přípravou her.</p></div>
+<div class="cell"><h3>HBH – Hry bez hranic</h3><p>Dlouhodobě, prodej ve stánku a práce na stanovištích.</p></div>
+<div class="cell"><h3>Čistá řeka Jizera</h3><p>Sběr odpadu kolem řeky.</p></div>
+<div class="cell"><h3>ČMELÁK</h3><p>Několikrát údržba louky na podporu biodiverzity.</p></div>
+<div class="cell"><h3>100 let jilemnické nemocnice</h3><p>Příprava a výzdoba areálu na oslavy.</p></div>
+<div class="cell"><h3>SKI Jilemnice</h3><p>Pět let tréninků a závodů v běžeckém lyžování.</p></div>
+<div class="cell"><h3>Třídní web</h3><p>Správa a obsah webu comamezaukoly.kvalitne.cz.</p></div>
+<div class="cell"><h3>Podcasty</h3><p>Poslouchám hlavně politiku, vědu, byznys a stavebnictví.</p><a class="btn btn-secondary btn-sm" href="podcasty.html">Seznam podcastů, které poslouchám →</a></div>
+</div>
+<div class="sub-head"><h3>Zájmy</h3><span class="sec-rule"></span></div>
+<div class="cells zajmy">
+<div class="cell"><h4>Kolo</h4><p>Rád objevuji nové trasy.</p></div>
+<div class="cell"><h4>Lyže</h4><p>Běžky po Krkonoších, sjezdovky pro radost.</p></div>
+<div class="cell"><h4>Lední hokej</h4><p>Rád sleduji zápasy a občas si i zahraju.</p></div>
+<div class="cell"><h4>Filmy a seriály</h4><p><a href="#film">Viz výše.</a></p></div>
+<div class="cell"><h4>Deskové a počítačové hry</h4><p>Strategie i večery s přáteli u stolu.</p></div>
+<div class="cell"><h4>Vaření a pečení</h4><p>Navazuji na kurz vaření a rád zkouším nové recepty.</p></div>
+</div>
+</section>
+</main>
+
+<footer class="foot wrap">
+<div class="tblock">
+<div><span class="brand"><span class="brand-mark" aria-hidden="true">JK</span>kucera.top</span></div>
+<div><span class="tb-k">Vypracoval</span><span class="tb-v">Jindřich Kučera · Jilemnice</span></div>
+<div><span class="tb-k">Aktualizováno</span><span class="tb-v">11/2026</span></div>
+<div><span class="tb-k">Kontakt</span><a class="tb-v" href="mailto:jindrich@kucera.top">jindrich@kucera.top</a></div>
+<a class="tb-up" href="#top">Nahoru ↑</a>
+</div>
 </footer>
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
-  <div class="lb-bar">
-    <span class="lb-title" id="lb-title"></span>
-    <div class="lb-tools">
-      <button class="btn btn-sm" type="button" data-zoom="out" aria-label="Oddálit">−</button>
-      <span class="lb-zoom" id="lb-zoom">100 %</span>
-      <button class="btn btn-sm" type="button" data-zoom="in" aria-label="Přiblížit">+</button>
-      <button class="btn btn-sm" type="button" data-zoom="fit">Na šířku</button>
-      <a class="btn btn-sm" id="lb-dl" href="#" download>Stáhnout PDF</a>
-      <button class="btn btn-sm" type="button" id="lb-close">Zavřít ✕</button>
-    </div>
-  </div>
-  <div class="lb-body" id="lb-body"></div>
+<div class="lb-bar">
+<span class="lb-title" id="lb-title"></span>
+<div class="lb-tools">
+<button class="btn btn-secondary btn-sm" type="button" data-zoom="out" aria-label="Oddálit">−</button>
+<span class="lb-zoom" id="lb-zoom">100 %</span>
+<button class="btn btn-secondary btn-sm" type="button" data-zoom="in" aria-label="Přiblížit">+</button>
+<button class="btn btn-secondary btn-sm" type="button" data-zoom="fit">Na šířku</button>
+<span class="lb-sep" aria-hidden="true"></span>
+<button class="btn btn-secondary btn-sm" type="button" id="lb-mode" aria-pressed="false">Blueprint</button>
+<a class="btn btn-secondary btn-sm" id="lb-dl" href="#" download>Stáhnout PDF</a>
+<button class="btn btn-primary btn-sm" type="button" id="lb-close">Zavřít ✕</button>
+</div>
+</div>
+<div class="lb-body" id="lb-body"></div>
 </div>
 
-<script>
-(function () {
-  var PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
-  var lb = document.getElementById('lb');
-  var body = document.getElementById('lb-body');
-  var titleEl = document.getElementById('lb-title');
-  var zoomEl = document.getElementById('lb-zoom');
-  var dl = document.getElementById('lb-dl');
-  var closeBtn = document.getElementById('lb-close');
-  var libPromise = null, doc = null, zoom = 1, fitScale = 1, gen = 0, lastFocus = null;
-
-  function loadLib() {
-    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
-    if (!libPromise) {
-      libPromise = new Promise(function (res, rej) {
-        var s = document.createElement('script');
-        s.src = PDFJS + 'pdf.min.js';
-        s.onload = function () {
-          window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.js';
-          res(window.pdfjsLib);
-        };
-        s.onerror = function () { libPromise = null; rej(); };
-        document.head.appendChild(s);
-      });
-    }
-    return libPromise;
-  }
-
-  function msg(t) { body.innerHTML = '<div class="lb-msg">' + t + '</div>'; }
-
-  function render() {
-    if (!doc) return;
-    var my = ++gen;
-    var scale = fitScale * zoom;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    zoomEl.textContent = Math.round(zoom * 100) + ' %';
-    var wrap = document.createElement('div');
-    wrap.className = 'lb-pages';
-    var chain = Promise.resolve();
-    for (var i = 1; i <= doc.numPages; i++) {
-      (function (n) {
-        chain = chain.then(function () {
-          if (my !== gen) return;
-          return doc.getPage(n).then(function (page) {
-            if (my !== gen) return;
-            var vp = page.getViewport({ scale: scale * dpr });
-            var c = document.createElement('canvas');
-            c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
-            c.style.width = Math.floor(vp.width / dpr) + 'px';
-            c.style.height = Math.floor(vp.height / dpr) + 'px';
-            wrap.appendChild(c);
-            if (n === 1) { body.innerHTML = ''; body.appendChild(wrap); }
-            return page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
-          });
-        });
-      })(i);
-    }
-  }
-
-  function computeFit() {
-    return doc.getPage(1).then(function (p) {
-      var vp = p.getViewport({ scale: 1 });
-      var avail = body.clientWidth - (window.innerWidth < 860 ? 24 : 48);
-      fitScale = Math.max(0.2, avail / vp.width);
-    });
-  }
-
-  function open(src, title) {
-    lastFocus = document.activeElement;
-    titleEl.textContent = title;
-    dl.href = src;
-    dl.setAttribute('download', src.split('/').pop());
-    lb.hidden = false;
-    document.body.classList.add('lb-open');
-    closeBtn.focus();
-    doc = null; zoom = 1;
-    msg('Načítám výkres…');
-    loadLib()
-      .then(function (lib) { return lib.getDocument(src).promise; })
-      .then(function (d) { doc = d; return computeFit(); })
-      .then(render)
-      .catch(function () {
-        body.innerHTML = '<iframe src="' + src + '#view=FitH" title="' + title + '"></iframe>';
-        zoomEl.textContent = '';
-      });
-  }
-
-  function close() {
-    gen++;
-    lb.hidden = true;
-    document.body.classList.remove('lb-open');
-    body.innerHTML = '';
-    if (doc) { doc.destroy(); doc = null; }
-    if (lastFocus) lastFocus.focus();
-  }
-
-  function setZoom(z) { zoom = Math.min(4, Math.max(0.5, z)); render(); }
-
-  document.querySelectorAll('[data-pdf]').forEach(function (el) {
-    el.addEventListener('click', function () { open(el.getAttribute('data-pdf'), el.getAttribute('data-title')); });
-  });
-  closeBtn.addEventListener('click', close);
-  lb.querySelectorAll('[data-zoom]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var a = b.getAttribute('data-zoom');
-      if (a === 'in') setZoom(zoom * 1.25);
-      else if (a === 'out') setZoom(zoom / 1.25);
-      else setZoom(1);
-    });
-  });
-  body.addEventListener('click', function (e) { if (e.target === body) close(); });
-  document.addEventListener('keydown', function (e) {
-    if (lb.hidden) return;
-    if (e.key === 'Escape') close();
-    else if (e.key === '+' || e.key === '=') setZoom(zoom * 1.25);
-    else if (e.key === '-') setZoom(zoom / 1.25);
-    else if (e.key === 'Tab') {
-      var f = lb.querySelectorAll('button, a[href]');
-      var first = f[0], last = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
-  body.addEventListener('wheel', function (e) {
-    if (!doc || !(e.ctrlKey || e.metaKey)) return;
-    e.preventDefault();
-    setZoom(e.deltaY < 0 ? zoom * 1.1 : zoom / 1.1);
-  }, { passive: false });
-  var rt;
-  window.addEventListener('resize', function () {
-    if (lb.hidden || !doc) return;
-    clearTimeout(rt);
-    rt = setTimeout(function () { computeFit().then(render); }, 200);
-  });
-})();
-</script>
-
+<script src="app.js"></script>
 </body>
 </html>

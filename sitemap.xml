@@ -1,11 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://kucera.top/</loc>
+    <loc>https://www.kucera.top/</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://www.kucera.top/vykresy/nahledy/lamelova-spojka.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.kucera.top/vykresy/nahledy/hridel-do-cirkularky.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.kucera.top/vykresy/nahledy/svarenec.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.kucera.top/vykresy/nahledy/remenice.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://kucera.top/podcasty.html</loc>
-    <priority>0.8</priority>
+    <loc>https://www.kucera.top/vykresy/lamelova-spojka.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kucera.top/vykresy/hridel-do-cirkularky.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kucera.top/vykresy/svarenec.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kucera.top/vykresy/remenice.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kucera.top/podcasty.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>

@@ -1,87 +1,70 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="cs" data-theme="blueprint">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Podcasty — Jindřich Kučera</title>
 <meta name="description" content="Podcasty, které poslouchá Jindřich Kučera.">
-<link rel="canonical" href="https://kucera.top/podcasty.html">
+<link rel="canonical" href="https://www.kucera.top/podcasty.html">
+<script>try{var t=localStorage.getItem('kucera-theme');if(t==='paper'||t==='blueprint')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --paper: #f5f2eb;
-    --ink: #1f1e1c;
-    --ink2: #4a4740;
-    --ink3: #858075;
-    --rule: #d6d0c3;
-    --red: #b23a22;
-  }
-
-  body {
-    background: var(--paper);
-    color: var(--ink);
-    font-family: 'IBM Plex Sans', system-ui, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: var(--rule); }
-  a:hover { color: var(--red); text-decoration-color: var(--red); }
-
-  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 64px; }
-
-  .back { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink3); text-decoration: none; }
-
-  h1 {
-    font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 38px;
-    font-weight: 700;
-    line-height: 1.1;
-    margin-top: 28px;
-    padding-bottom: 12px;
-    border-bottom: 2px solid var(--ink);
-  }
-
-  .item { padding: 24px 0; border-bottom: 1px solid var(--rule); }
-  .item:last-child { border-bottom: none; }
-  .item h2 { font-size: 19px; font-weight: 600; }
-  .item .topic { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink3); margin-top: 2px; }
-  .item p { color: var(--ink2); margin-top: 10px; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<div class="wrap">
-  <a href="index.html#aktivity" class="back">← zpět na kucera.top</a>
-  <h1>Co si rád poslechnu</h1>
-
-  <div class="item">
-    <h2><a href="https://zjistivic.cz/" target="_blank" rel="noopener">Zjisti víc ↗</a></h2>
-    <div class="topic">věda, historie, společnost</div>
-    <p>Populárně-naučný podcast, ve kterém se srozumitelně rozebírají zajímavá témata. Baví mě, že se na všechno od vědy přes historii po společnost dívají do hloubky, s nadhledem a se spoustou konkrétních příkladů.</p>
-  </div>
-
-  <div class="item">
-    <h2><a href="https://www.vojtazizka.cz/" target="_blank" rel="noopener">Vojta Žižka ↗</a></h2>
-    <div class="topic">investování, byznys</div>
-    <p>Rozhovory s lidmi z byznysu, investování, nemovitostí a krypta. Poslouchám ho kvůli reálným podnikatelským příběhům a praktickým radám.</p>
-  </div>
-
-  <div class="item">
-    <h2><a href="https://kecyapolitika.cz/" target="_blank" rel="noopener">Kecy a politika ↗</a></h2>
-    <div class="topic">politika, společnost, komentáře</div>
-    <p>Baví mě jejich vhled do zákulisí, otevřenost a schopnost pojmenovat věci na rovinu s dávkou ironie. Poslouchám ho kvůli přehledu v aktuálním dění v ČR.</p>
-  </div>
-
-  <div class="item">
-    <h2><a href="https://www.youtube.com/playlist?list=PL5RkVA8u0fyA2ZTNcV53O2VldwR1CzPUU" target="_blank" rel="noopener">Stavební deník ↗</a></h2>
-    <div class="topic">stavebnictví, architektura, realizace</div>
-    <p>Podcast zaměřený na praxi ze světa stavebnictví, rekonstrukcí a architektury. Poslouchám ho kvůli konkrétním zkušenostem ze staveb, zábavným příběhům a zajímavostem ze stavebnictví.</p>
-  </div>
+<body id="top">
+<header class="top" id="hdr"><div class="top-in">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">JK</span><span class="brand-name">Jindřich Kučera</span></a>
+<a class="back" href="index.html#aktivity">← zpět<span class="back-x"> na kucera.top</span></a>
+<div class="seg" role="radiogroup" aria-label="Vzhled stránky">
+<label class="seg-opt"><input type="radio" name="theme" value="blueprint">Blueprint</label>
+<label class="seg-opt"><input type="radio" name="theme" value="paper">Papír</label>
 </div>
+</div></header>
+
+<main class="wrap">
+<div class="pod-hero">
+<div class="lbl">Podcasty</div>
+<h1>Co si rád poslechnu</h1>
+</div>
+<div class="pods">
+<article class="pod blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="pod-top"><span class="balloon">01</span><span class="lbl">věda, historie, společnost</span></div>
+<h2><a href="https://zjistivic.cz/" target="_blank" rel="noopener">Zjisti víc ↗</a></h2>
+<p>Populárně-naučný podcast, ve kterém se srozumitelně rozebírají zajímavá témata. Baví mě, že se na všechno od vědy přes historii po společnost dívají do hloubky, s nadhledem a se spoustou konkrétních příkladů.</p>
+</article>
+<article class="pod blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="pod-top"><span class="balloon">02</span><span class="lbl">investování, byznys</span></div>
+<h2><a href="https://www.vojtazizka.cz/" target="_blank" rel="noopener">Vojta Žižka ↗</a></h2>
+<p>Rozhovory s lidmi z byznysu, investování, nemovitostí a krypta. Poslouchám ho kvůli reálným podnikatelským příběhům a praktickým radám.</p>
+</article>
+<article class="pod blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="pod-top"><span class="balloon">03</span><span class="lbl">politika, společnost, komentáře</span></div>
+<h2><a href="https://kecyapolitika.cz/" target="_blank" rel="noopener">Kecy a politika ↗</a></h2>
+<p>Baví mě jejich vhled do zákulisí, otevřenost a schopnost pojmenovat věci na rovinu s dávkou ironie. Poslouchám ho kvůli přehledu v aktuálním dění v ČR.</p>
+</article>
+<article class="pod blueprint">
+<i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<div class="pod-top"><span class="balloon">04</span><span class="lbl">stavebnictví, architektura, realizace</span></div>
+<h2><a href="https://www.youtube.com/playlist?list=PL5RkVA8u0fyA2ZTNcV53O2VldwR1CzPUU" target="_blank" rel="noopener">Stavební deník ↗</a></h2>
+<p>Podcast zaměřený na praxi ze světa stavebnictví, rekonstrukcí a architektury. Poslouchám ho kvůli konkrétním zkušenostem ze staveb, zábavným příběhům a zajímavostem ze stavebnictví.</p>
+</article>
+</div>
+</main>
+
+<footer class="foot wrap">
+<div class="tblock">
+<div><span class="brand"><span class="brand-mark" aria-hidden="true">JK</span>kucera.top</span></div>
+<div><span class="tb-k">Vypracoval</span><span class="tb-v">Jindřich Kučera · Jilemnice</span></div>
+<div><span class="tb-k">Aktualizováno</span><span class="tb-v">11/2026</span></div>
+<div><span class="tb-k">Kontakt</span><a class="tb-v" href="mailto:jindrich@kucera.top">jindrich@kucera.top</a></div>
+<a class="tb-up" href="#top">Nahoru ↑</a>
+</div>
+</footer>
+<script src="app.js"></script>
 </body>
 </html>
