@@ -4,1324 +4,851 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Hlavní SEO pro Google a Seznam -->
-<title>Jindřich Kučera — Strojírenství, CNC a film</title>
-<meta name="description" content="Osobní web Jindřicha Kučery. Student strojírenství z Jilemnice, CNC programování (Heidenhain, ShopTurn), 3D modelování v SolidWorks (CSWP), praxe ve výrobě a filmový recenzent (Arecuk).">
+<title>Jindřich Kučera — konstruktér, student strojírenství</title>
+<meta name="description" content="Osobní web Jindřicha Kučery z Jilemnice. Student strojírenství (3D design a CNC) na VOŠ a SPŠ Jičín, konstruktér v TRANSPORTA Technology, certifikát CSWP v SolidWorks, praxe u CNC frézky. Píšu recenze na ČSFD jako Arecuk.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://kucera.top/">
 
-<!-- Náhledy pro sociální sítě (LinkedIn, Facebook, atd.) -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kucera.top/">
-<meta property="og:title" content="Jindřich Kučera — Strojírenství & CNC">
-<meta property="og:description" content="Student strojírenství s praktickými zkušenostmi z CNC provozu, 3D modelování v SolidWorks a práce v průmyslových provozech. Certifikovaný CSWP.">
+<meta property="og:title" content="Jindřich Kučera — konstruktér, student strojírenství">
+<meta property="og:description" content="Student strojírenství z Jilemnice. Výkresová dokumentace v Advance Steel, modely v SolidWorks (CSWP), praxe u CNC frézky.">
 <meta property="og:image" content="https://kucera.top/nahled.png">
 
-<!-- Náhledy pro X (Twitter) -->
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:url" content="https://kucera.top/">
-<meta property="twitter:title" content="Jindřich Kučera — Strojírenství & CNC">
-<meta property="twitter:description" content="Student strojírenství s praktickými zkušenostmi z CNC provozu, 3D modelování v SolidWorks a práce v průmyslových provozech. Certifikovaný CSWP.">
+<meta property="twitter:title" content="Jindřich Kučera — konstruktér, student strojírenství">
+<meta property="twitter:description" content="Student strojírenství z Jilemnice. Výkresová dokumentace v Advance Steel, modely v SolidWorks (CSWP), praxe u CNC frézky.">
 <meta property="twitter:image" content="https://kucera.top/nahled.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --bg: #0A1520;
-    --bg2: #0F1D2E;
-    --bg3: #142233;
-    --surface: #1A2E42;
-    --surface2: #1F3650;
-    --orange: #FF6B35;
-    --orange-dim: rgba(255,107,53,0.15);
-    --orange-dim2: rgba(255,107,53,0.08);
-    --blue: #3B82F6;
-    --blue-dim: rgba(59,130,246,0.12);
-    --text: #E8EDF4;
-    --text2: #94A3B8;
-    --text3: #556D87;
-    --border: rgba(255,255,255,0.07);
-    --border2: rgba(255,255,255,0.12);
-    --radius: 12px;
-    --radius-lg: 20px;
-    --grid-color: rgba(59,130,246,0.06);
+    --paper: #f5f2eb;
+    --paper2: #ece8de;
+    --ink: #1f1e1c;
+    --ink2: #4a4740;
+    --ink3: #858075;
+    --rule: #d6d0c3;
+    --red: #b23a22;
+    --serif: 'Source Serif 4', Georgia, serif;
+    --sans: 'IBM Plex Sans', system-ui, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
   }
 
   html { scroll-behavior: smooth; }
 
   body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Inter', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
     font-size: 16px;
     line-height: 1.6;
-    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
   }
 
-  /* ---- GRID BACKGROUND ---- */
-  body::before {
-    content: '';
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--grid-color) 1px, transparent 1px),
-      linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
-    background-size: 40px 40px;
-    pointer-events: none;
-    z-index: 0;
-  }
+  a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--red); text-decoration-color: var(--red); }
 
-  /* ---- NAV ---- */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    padding: 0 2rem;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: rgba(10,21,32,0.85);
-    backdrop-filter: blur(16px);
-    border-bottom: 1px solid var(--border);
-  }
-
-  .nav-logo {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text);
-    text-decoration: none;
-    letter-spacing: 0.02em;
-  }
-
-  .nav-logo span { color: var(--orange); }
-
-  .nav-links {
-    display: flex;
-    gap: 2rem;
-    list-style: none;
-  }
-
-  .nav-links a {
-    font-size: 13px;
-    font-weight: 400;
-    color: var(--text2);
-    text-decoration: none;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-
-  .nav-links a:hover { color: var(--text); }
-
-  /* ---- HERO ---- */
-  #hero {
-    position: relative;
-    z-index: 1;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 120px 2rem 80px;
-    max-width: 1100px;
+  .page {
+    max-width: 1080px;
     margin: 0 auto;
+    padding: 64px 32px 40px;
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 72px;
   }
 
-  .hero-label {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--orange);
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .hero-label::before {
-    content: '';
-    display: inline-block;
-    width: 32px;
-    height: 1px;
-    background: var(--orange);
-  }
-
-  h1 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(52px, 9vw, 96px);
-    font-weight: 700;
-    line-height: 1.0;
-    letter-spacing: -0.03em;
-    color: var(--text);
-    margin-bottom: 1.5rem;
-  }
-
-  h1 .accent { color: var(--orange); }
-
-  .hero-sub {
-    font-size: clamp(16px, 2vw, 20px);
-    font-weight: 300;
-    color: var(--text2);
-    max-width: 600px;
-    line-height: 1.7;
-    margin-bottom: 3rem;
-  }
-
-  .hero-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 3.5rem;
-  }
-
-  .tag {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.06em;
-    padding: 6px 14px;
-    border: 1px solid var(--border2);
-    border-radius: 100px;
-    color: var(--text2);
-    background: var(--bg3);
-    text-transform: uppercase;
-  }
-
-  .tag.hi { border-color: rgba(255,107,53,0.4); color: var(--orange); background: var(--orange-dim2); }
-
-  .hero-cta {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
-  .btn {
-    font-family: 'Space Grotesk', sans-serif;
+  /* ---------- LEFT COLUMN ---------- */
+  aside {
+    position: sticky;
+    top: 48px;
+    align-self: start;
     font-size: 14px;
-    font-weight: 500;
-    letter-spacing: 0.05em;
-    padding: 12px 28px;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: all 0.2s;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
   }
 
-  .btn-primary {
-    background: var(--orange);
-    color: #fff;
-    border: none;
-  }
-
-  .btn-primary:hover { background: #ff7d4d; transform: translateY(-1px); }
-
-  .btn-ghost {
-    background: transparent;
-    color: var(--text2);
-    border: 1px solid var(--border2);
-  }
-
-  .btn-ghost:hover { border-color: var(--text2); color: var(--text); }
-
-  .hero-stats {
-    position: absolute;
-    right: 2rem;
-    top: 50%;
-    transform: translateY(-50%);
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  .stat-item {
-    text-align: right;
-  }
-
-  .stat-num {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 36px;
+  .name {
+    font-family: var(--serif);
+    font-size: 40px;
     font-weight: 700;
-    color: var(--text);
-    line-height: 1;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
   }
 
-  .stat-num span { color: var(--orange); }
-
-  .stat-label {
-    font-size: 11px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text3);
-    margin-top: 4px;
+  .role {
+    margin-top: 12px;
+    color: var(--ink2);
+    font-size: 15px;
+    line-height: 1.45;
   }
 
-  .stat-divider {
-    width: 1px;
-    height: 40px;
-    background: var(--border2);
-    margin-left: auto;
-  }
+  .side-block { margin-top: 32px; }
 
-  /* ---- SECTIONS ---- */
-  section {
-    position: relative;
-    z-index: 1;
-    padding: 100px 2rem;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .section-header {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 60px;
-  }
-
-  .section-num {
-    font-family: 'Space Grotesk', sans-serif;
+  .side-block h3 {
+    font-family: var(--mono);
     font-size: 11px;
     font-weight: 500;
-    letter-spacing: 0.15em;
-    color: var(--orange);
     text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink3);
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 10px;
   }
+
+  .side-list { list-style: none; }
+  .side-list li { padding: 3px 0; }
+  .side-list .k { color: var(--ink3); display: inline-block; min-width: 70px; }
+
+  .lang { display: flex; justify-content: space-between; padding: 3px 0; }
+  .lang span:last-child { font-family: var(--mono); font-size: 13px; color: var(--ink2); }
+
+  .side-nav { list-style: none; }
+  .side-nav a { text-decoration: none; color: var(--ink2); display: block; padding: 2px 0; }
+  .side-nav a:hover { color: var(--red); }
+
+  /* ---------- MAIN ---------- */
+  main { min-width: 0; }
+
+  .intro {
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.55;
+    color: var(--ink);
+    max-width: 640px;
+  }
+  .intro p + p { margin-top: 14px; }
+
+  section { margin-top: 64px; }
 
   h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(28px, 4vw, 40px);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--text);
-  }
-
-  .section-line {
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-  }
-
-  /* ---- EXPERIENCE ---- */
-  .timeline {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .timeline-item {
-    display: grid;
-    grid-template-columns: 160px 1fr;
-    gap: 2rem;
-    padding: 40px 0;
-    border-bottom: 1px solid var(--border);
-    position: relative;
-  }
-
-  .timeline-item:last-child { border-bottom: none; }
-
-  .timeline-meta {
-    padding-top: 4px;
-  }
-
-  .timeline-date {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--orange);
-    letter-spacing: 0.05em;
-    margin-bottom: 6px;
-  }
-
-  .timeline-company {
-    font-size: 12px;
-    color: var(--text3);
-    letter-spacing: 0.03em;
-  }
-
-  .timeline-content h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 20px;
+    font-family: var(--serif);
+    font-size: 26px;
     font-weight: 600;
-    color: var(--text);
+    letter-spacing: -0.005em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--ink);
     margin-bottom: 8px;
-    letter-spacing: -0.01em;
   }
 
-  .timeline-content .role-sub {
-    font-size: 14px;
-    color: var(--orange);
-    font-weight: 400;
-    margin-bottom: 14px;
+  .entry {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 24px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .entry:last-child { border-bottom: none; }
+
+  .when {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink2);
+    line-height: 1.5;
+    padding-top: 3px;
+  }
+  .when .now { color: var(--red); }
+
+  .entry h3 {
+    font-family: var(--sans);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.35;
   }
 
-  .timeline-content p {
+  .entry .where {
+    color: var(--ink2);
     font-size: 15px;
-    color: var(--text2);
-    line-height: 1.65;
-    margin-bottom: 16px;
+    margin-top: 2px;
   }
 
-  .task-list {
+  .entry p {
+    margin-top: 10px;
+    color: var(--ink2);
+    font-size: 15px;
+  }
+
+  .entry ul {
+    margin-top: 10px;
+    padding-left: 18px;
+    color: var(--ink2);
+    font-size: 15px;
+  }
+  .entry ul li { padding: 2px 0; }
+  .entry ul li::marker { color: var(--ink3); }
+
+  .cert {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .cert img {
+    width: 84px;
+    height: 84px;
+    flex-shrink: 0;
+    background: #fff;
+    padding: 5px;
+    border: 1px solid var(--rule);
+  }
+  .cert small { display: block; margin-top: 6px; font-size: 13px; color: var(--ink3); }
+
+  /* skills table */
+  .skills { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .skills th, .skills td { text-align: left; vertical-align: top; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .skills tr:last-child th, .skills tr:last-child td { border-bottom: none; }
+  .skills th { width: 174px; font-weight: 600; padding-right: 24px; }
+  .skills td { color: var(--ink2); }
+  .skills td b { color: var(--ink); font-weight: 500; }
+
+  /* film */
+  .film-text { color: var(--ink2); font-size: 16px; max-width: 640px; margin-top: 18px; }
+  .film-text p + p { margin-top: 12px; }
+
+  .links {
     list-style: none;
+    margin-top: 20px;
+    border-top: 1px solid var(--rule);
+  }
+  .links li { border-bottom: 1px solid var(--rule); }
+  .links a {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 11px 0;
+    text-decoration: none;
+  }
+  .links a span:last-child { font-family: var(--mono); font-size: 13px; color: var(--ink3); }
+  .links a:hover span:last-child { color: var(--red); }
+
+  /* activities */
+  .plain { list-style: none; margin-top: 10px; }
+  .plain li { padding: 12px 0; border-bottom: 1px solid var(--rule); color: var(--ink2); font-size: 15px; }
+  .plain li:last-child { border-bottom: none; }
+  .plain b { color: var(--ink); font-weight: 600; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+
+
+  /* buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font: 500 14px/1 var(--sans);
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--ink);
+    padding: 9px 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .15s, color .15s;
+  }
+  .btn:hover, .btn:focus-visible { background: var(--ink); color: var(--paper); }
+  .btn-sm { font-size: 13px; padding: 6px 10px; }
+
+  /* drawings */
+  .dwg-intro { color: var(--ink2); font-size: 15px; margin-top: 14px; max-width: 640px; }
+  .dwg-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 24px;
+    margin-top: 24px;
+  }
+  .dwg {
     display: flex;
     flex-direction: column;
-    gap: 7px;
+    border: 1px solid var(--rule);
+    background: #fbfaf6;
   }
-
-  .task-list li {
-    font-size: 14px;
-    color: var(--text2);
-    padding-left: 18px;
-    position: relative;
-  }
-
-  .task-list li::before {
-    content: '—';
-    position: absolute;
-    left: 0;
-    color: var(--text3);
-    font-size: 12px;
-  }
-
-  /* ---- SKILLS ---- */
-  .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-  }
-
-  .skill-card {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 28px;
-    transition: border-color 0.2s, transform 0.2s;
-  }
-
-  .skill-card:hover {
-    border-color: var(--border2);
-    transform: translateY(-2px);
-  }
-
-  .skill-card-icon {
-    width: 44px;
-    height: 44px;
-    border-radius: 10px;
-    background: var(--orange-dim);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 18px;
-  }
-
-  .skill-card-icon svg { width: 22px; height: 22px; stroke: var(--orange); fill: none; stroke-width: 1.8; }
-
-  .skill-card h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 4px;
-    letter-spacing: 0.01em;
-  }
-
-  .skill-card .skill-level {
-    font-size: 12px;
-    color: var(--orange);
-    margin-bottom: 14px;
-    font-weight: 400;
-  }
-
-  .skill-card p {
-    font-size: 14px;
-    color: var(--text2);
-    line-height: 1.6;
-  }
-
-  /* ---- CERT BADGE ---- */
-  .cert-banner {
-    background: linear-gradient(135deg, var(--surface) 0%, var(--surface2) 100%);
-    border: 1px solid rgba(255,107,53,0.3);
-    border-radius: var(--radius-lg);
-    padding: 32px 40px;
-    display: flex;
-    align-items: center;
-    gap: 32px;
-    margin-bottom: 60px;
-    position: relative;
+  .dwg-thumb {
+    display: block;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    padding: 0;
+    background: #fff;
+    cursor: zoom-in;
+    aspect-ratio: 900 / 636;
     overflow: hidden;
   }
-
-  .cert-banner::before {
-    content: '';
-    position: absolute;
-    top: -40px; right: -40px;
-    width: 200px; height: 200px;
-    border-radius: 50%;
-    background: var(--orange-dim2);
-    pointer-events: none;
-  }
-
-  .cert-icon {
-    width: 64px;
-    height: 64px;
-    border-radius: 16px;
-    background: var(--orange-dim);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .cert-icon svg { width: 32px; height: 32px; stroke: var(--orange); fill: none; stroke-width: 1.5; }
-
-  .cert-info h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 4px;
-  }
-
-  .cert-info p {
-    font-size: 14px;
-    color: var(--text2);
-  }
-
-  .cert-info .cert-date {
-    display: inline-block;
-    margin-top: 8px;
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--orange);
-    background: var(--orange-dim);
-    padding: 4px 10px;
-    border-radius: 100px;
-  }
-
-  /* ---- EDUCATION ---- */
-  .edu-cards {
+  .dwg-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+  .dwg-thumb:hover img { transform: scale(1.03); }
+  .dwg-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+  .dwg-body h3 { font-size: 17px; font-weight: 600; line-height: 1.3; }
+  .dwg-type { font-family: var(--mono); font-size: 12px; color: var(--ink3); margin-top: 3px; }
+  .dwg-body p { color: var(--ink2); font-size: 14px; margin-top: 10px; }
+  .dwg-meta {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
-  }
-
-  .edu-card {
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 32px;
-    transition: border-color 0.2s;
-  }
-
-  .edu-card:hover { border-color: var(--border2); }
-
-  .edu-card .year {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--text3);
-    margin-bottom: 12px;
-  }
-
-  .edu-card h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 6px;
-    line-height: 1.3;
-    letter-spacing: -0.01em;
-  }
-
-  .edu-card .field {
+    grid-template-columns: auto 1fr;
+    gap: 3px 14px;
     font-size: 13px;
-    color: var(--orange);
-    margin-bottom: 14px;
+    margin: 12px 0 16px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--rule);
   }
+  .dwg-meta dt { color: var(--ink3); }
+  .dwg-meta dd { color: var(--ink); }
+  .dwg .btn { margin-top: auto; align-self: flex-start; }
 
-  .edu-card p {
-    font-size: 14px;
-    color: var(--text2);
-    line-height: 1.65;
-  }
-
-  /* ---- FILM SECTION ---- */
-  .film-block {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: center;
-  }
-
-  .film-text h2 {
-    margin-bottom: 20px;
-  }
-
-  .film-text p {
-    font-size: 16px;
-    color: var(--text2);
-    line-height: 1.75;
-    margin-bottom: 24px;
-  }
-
-  .csfd-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 14px 22px;
-    background: var(--bg3);
-    border: 1px solid var(--border2);
-    border-radius: var(--radius);
-    text-decoration: none;
-    transition: border-color 0.2s, transform 0.2s;
-  }
-
-  .csfd-badge:hover {
-    border-color: var(--orange);
-    transform: translateX(4px);
-  }
-
-  .csfd-badge .csfd-label {
+  /* lightbox */
+  .lb {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: #2a2926;
     display: flex;
     flex-direction: column;
   }
-
-  .csfd-badge .csfd-title {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--text);
-  }
-
-  .csfd-badge .csfd-sub {
-    font-size: 12px;
-    color: var(--text3);
-  }
-
-  .csfd-arrow {
-    margin-left: auto;
-    color: var(--orange);
-    font-size: 18px;
-  }
-
-    .film-visual {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        grid-template-rows: repeat(2, 120px);
-        gap: 12px;
-      }
-
-      .film-cell {
-        border-radius: 8px;
-        background: var(--surface);
-        border: 1px solid var(--border);
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        padding: 12px;
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--text3);
-        text-decoration: none;
-        transition: all 0.2s ease;
-        text-align: center;
-      }
-
-      .film-cell svg { width: 26px; height: 26px; stroke: var(--text3); fill: none; stroke-width: 1.5; transition: stroke 0.2s; }
-      
-      .film-cell:hover {
-        border-color: rgba(255,107,53,0.3);
-        background: var(--orange-dim2);
-        color: var(--orange);
-        transform: translateY(-3px);
-      }
-      .film-cell:hover svg { stroke: var(--orange); }
-
-  /* ---- HOBBIES ---- */
-  .hobby-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-
-  .hobby-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 10px 18px;
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: 100px;
-    font-size: 14px;
-    color: var(--text2);
-    transition: border-color 0.2s, color 0.2s;
-  }
-
-  .hobby-pill:hover { border-color: var(--border2); color: var(--text); }
-
-  .hobby-pill svg { width: 16px; height: 16px; stroke: var(--text3); fill: none; stroke-width: 1.8; }
-
-  /* ---- CONTACT ---- */
-  #contact {
-    border-top: 1px solid var(--border);
-  }
-
-  .contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: start;
-  }
-
-  .contact-info h2 { margin-bottom: 16px; }
-  .contact-info p { color: var(--text2); font-size: 16px; line-height: 1.7; margin-bottom: 32px; }
-
-  .contact-items {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .contact-item {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 16px 20px;
-    background: var(--bg3);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    text-decoration: none;
-    transition: border-color 0.2s;
-  }
-
-  .contact-item:hover { border-color: var(--border2); }
-
-  .contact-icon {
-    width: 38px;
-    height: 38px;
-    border-radius: 8px;
-    background: var(--orange-dim);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .contact-icon svg { width: 18px; height: 18px; stroke: var(--orange); fill: none; stroke-width: 1.8; }
-
-  .contact-item-text .ci-label {
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--text3);
-    margin-bottom: 2px;
-    font-weight: 500;
-  }
-
-  .contact-item-text .ci-value {
-    font-size: 15px;
-    color: var(--text);
-    font-weight: 400;
-  }
-
-  .contact-extra {
-    padding-top: 8px;
-  }
-
-  .contact-extra h3 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--text);
-    margin-bottom: 14px;
-    letter-spacing: -0.01em;
-  }
-
-  .activity-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .activity-list li {
-    font-size: 14px;
-    color: var(--text2);
-    padding-left: 20px;
-    position: relative;
-    line-height: 1.5;
-  }
-
-  .activity-list li::before {
-    content: '●';
-    position: absolute;
-    left: 0;
-    font-size: 6px;
-    top: 6px;
-    color: var(--orange);
-  }
-
-  /* ---- FOOTER ---- */
-  footer {
-    position: relative;
-    z-index: 1;
-    border-top: 1px solid var(--border);
-    padding: 32px 2rem;
-    max-width: 1100px;
-    margin: 0 auto;
+  .lb[hidden] { display: none; }
+  .lb-bar {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 16px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
   }
-
-  footer p {
-    font-size: 13px;
-    color: var(--text3);
+  .lb-title { font-family: var(--serif); font-weight: 600; font-size: 18px; }
+  .lb-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .lb-zoom { font-family: var(--mono); font-size: 13px; min-width: 52px; text-align: center; color: var(--ink2); }
+  .lb-body {
+    flex: 1;
+    overflow: auto;
+    padding: 24px;
+    -webkit-overflow-scrolling: touch;
   }
+  .lb-pages { display: flex; flex-direction: column; align-items: center; gap: 20px; min-width: min-content; margin: 0 auto; }
+  .lb-pages canvas { background: #fff; box-shadow: 0 2px 16px rgba(0,0,0,.4); display: block; }
+  .lb-msg { color: #ddd; font-family: var(--mono); font-size: 14px; text-align: center; padding: 40px 0; }
+  .lb-body iframe { width: 100%; height: 100%; border: 0; background: #fff; }
+  body.lb-open { overflow: hidden; }
 
-  footer .footer-name {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--text2);
-  }
-
-  /* ---- DIVIDER LINE FULL WIDTH ---- */
-  .full-divider {
-    position: relative;
-    z-index: 1;
-    border: none;
-    border-top: 1px solid var(--border);
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  /* ---- SCROLL INDICATOR ---- */
-  .scroll-hint {
-    position: absolute;
-    bottom: 40px;
-    left: 2rem;
+  footer {
+    max-width: 1080px;
+    margin: 40px auto 0;
+    padding: 20px 32px 40px;
     display: flex;
-    align-items: center;
-    gap: 10px;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: var(--mono);
     font-size: 12px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text3);
+    color: var(--ink3);
+    border-top: 1px solid var(--rule);
   }
 
-  .scroll-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--orange);
-    animation: pulse 2s ease-in-out infinite;
+  @media (max-width: 860px) {
+    .page { grid-template-columns: 1fr; gap: 40px; padding: 40px 20px 24px; }
+    aside { position: static; }
+    .side-nav-block { display: none; }
+    .entry { grid-template-columns: 1fr; gap: 4px; }
+    .skills th { display: block; width: auto; padding-bottom: 2px; border-bottom: none; }
+    .skills td { display: block; padding-top: 0; }
+    .cols { grid-template-columns: 1fr; }
+    .dwg-grid { grid-template-columns: 1fr; }
+    .lb-body { padding: 12px; }
+    .lb-title { font-size: 16px; width: 100%; }
+    .intro { font-size: 19px; }
+    footer { padding: 20px; flex-direction: column; }
   }
 
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.5; transform: scale(0.7); }
-  }
-
-  /* ---- RESPONSIVE ---- */
-  @media (max-width: 800px) {
-    nav { padding: 0 1rem; }
-    .nav-links { display: none; }
-
-    #hero { padding: 100px 1rem 60px; }
-    section { padding: 70px 1rem; }
-
-    .hero-stats { display: none; }
-
-    .timeline-item {
-      grid-template-columns: 1fr;
-      gap: 8px;
-    }
-
-    .film-block { grid-template-columns: 1fr; }
-    .film-visual { display: none; }
-
-    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
-    footer { flex-direction: column; gap: 8px; text-align: center; }
-  }
-
-  /* ---- FADE IN ON SCROLL ---- */
-  .fade-in {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-
-  .fade-in.visible {
-    opacity: 1;
-    transform: translateY(0);
+  @media print {
+    body { background: #fff; }
+    aside { position: static; }
+    .side-nav-block, .dwg .btn, .lb { display: none; }
+    section { break-inside: avoid-page; }
   }
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <a href="#hero" class="nav-logo">Jindřich <span>Kučera</span></a>
-  <ul class="nav-links">
-    <li><a href="#experience">Praxe</a></li>
-    <li><a href="#skills">Dovednosti</a></li>
-    <li><a href="#education">Vzdělání</a></li>
-    <li><a href="#film">Film</a></li>
-    <li><a href="#contact">Kontakt</a></li>
-  </ul>
-</nav>
+<div class="page">
 
-<!-- HERO -->
-<div id="hero">
-  <div class="hero-label">Strojírenství & CNC Programování</div>
-  <h1>Jindřich<br><span class="accent">Kučera</span></h1>
-  <p class="hero-sub">Student strojírenství s praktickými zkušenostmi z CNC provozu, 3D modelování v SolidWorks a práce v průmyslových provozech. Certifikovaný CSWP.</p>
-  <div class="hero-tags">
-    <span class="tag hi">CSWP Certifikát</span>
-    <span class="tag">SolidWorks</span>
-    <span class="tag">CNC Frézka</span>
-    <span class="tag">Creo Parametric</span>
-    <span class="tag">3D Tisk</span>
-    <span class="tag">Byznys ERP</span>
-  </div>
-  <div class="hero-cta">
-    <a href="#contact" class="btn btn-primary">Kontaktovat</a>
-    <a href="#experience" class="btn btn-ghost">Pracovní zkušenosti →</a>
-  </div>
+  <aside>
+    <div class="name">Jindřich<br>Kučera</div>
+    <div class="role">Konstruktér, student strojírenství<br>(3D design a CNC)</div>
 
-  <div class="hero-stats">
-      <div class="stat-item">
-            <div class="stat-num">17</div>
-            <div class="stat-label">let</div>
+    <div class="side-block">
+      <h3>Kontakt</h3>
+      <ul class="side-list">
+        <li><span class="k">E-mail</span><a href="mailto:jindrich@kucera.top">jindrich@kucera.top</a></li>
+        <li><span class="k">Telefon</span><a href="tel:+420731639882">731 639 882</a></li>
+        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/jind%C5%99ich-ku%C4%8Dera/" target="_blank" rel="noopener">Jindřich Kučera</a></li>
+        <li><span class="k">Bydliště</span>Jilemnice<br><span class="k"></span>v týdnu internát Jičín</li>
+      </ul>
+    </div>
+
+    <div class="side-block">
+      <h3>Jazyky</h3>
+      <div class="lang"><span>Čeština</span><span>rodilý</span></div>
+      <div class="lang"><span>Angličtina</span><span>B1</span></div>
+      <div class="lang"><span>Němčina</span><span>A1</span></div>
+    </div>
+
+    <div class="side-block side-nav-block">
+      <h3>Na stránce</h3>
+      <ul class="side-nav">
+        <li><a href="#praxe">Praxe</a></li>
+        <li><a href="#vykresy">Ukázky výkresů</a></li>
+        <li><a href="#vzdelani">Vzdělání</a></li>
+        <li><a href="#kurzy">Kurzy a certifikáty</a></li>
+        <li><a href="#dovednosti">Dovednosti</a></li>
+        <li><a href="#film">Filmy a recenze</a></li>
+        <li><a href="#aktivity">Aktivity a zájmy</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main>
+
+    <div class="intro">
+      <p>Studuji strojírenství se zaměřením na 3D design a CNC na VOŠ a SPŠ v Jičíně. Od října 2026 pracuji jako konstruktér v TRANSPORTA Technology, kde kreslím výkresovou dokumentaci do výroby v Advance Steel a upravuji modely v SolidWorks.</p>
+      <p>Předtím jsem několik brigád strávil u CNC frézky v JINOVĚ. V prosinci 2025 jsem složil zkoušku CSWP. Ve volném čase píšu recenze na ČSFD.</p>
+    </div>
+
+    <!-- PRAXE -->
+    <section id="praxe">
+      <h2>Praxe</h2>
+
+      <div class="entry">
+        <div class="when">10/2026 – <span class="now">dosud</span></div>
+        <div>
+          <h3>Konstruktér</h3>
+          <div class="where">TRANSPORTA Technology s.r.o.</div>
+          <ul>
+            <li>Výkresová dokumentace do výroby v Autodesk Advance Steel</li>
+            <li>Úpravy modelů v SolidWorks</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">08/2025<br>05, 07, 08/2026</div>
+        <div>
+          <h3>Operátor CNC frézky, administrativa, údržba</h3>
+          <div class="where">JINOVA, s.r.o.</div>
+          <ul>
+            <li>Upínání obrobků a nástrojů, příprava programu pro spuštění CNC frézky</li>
+            <li>Čtení výkresové dokumentace</li>
+            <li>Kontrola a měření výrobků mikrometry a kalibry</li>
+            <li>Pískování obrobků a polotovarů</li>
+            <li>Zápis pracovních výkazů do systému Byznys</li>
+            <li>Údržba: úhlová bruska, nátěry, údržba areálu</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">08/2024<br>07/2025</div>
+        <div>
+          <h3>Technický pracovník – údržba a stavba ohradníků</h3>
+          <div class="where">AGROJILM, s.r.o.</div>
+          <ul>
+            <li>Stavba elektrických ohradníků pro živočišnou výrobu, opravy stávajících</li>
+            <li>Kácení a pořez stromů motorovou pilou včetně její údržby</li>
+            <li>Štípání dřeva, práce s křovinořezem (struna i mačeta)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">07/2024</div>
+        <div>
+          <h3>Pracovník údržby a výroby</h3>
+          <div class="where">DELFI REHAB spol. s r.o.</div>
+          <ul>
+            <li>Natírání a broušení povrchů</li>
+            <li>Manipulace s materiálem, řezání polotovarů</li>
+            <li>Kontrola a měření výrobků</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- VÝKRESY -->
+    <section id="vykresy">
+      <h2>Ukázka výkresů a technické dokumentace</h2>
+      <p class="dwg-intro">Výkresy ze školních projektů na SPŠ Jičín. Po kliknutí se výkres otevře přímo tady, můžete ho přiblížit nebo stáhnout jako PDF.</p>
+      <div class="dwg-grid">
+        <article class="dwg">
+          <button class="dwg-thumb" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka" aria-label="Zobrazit výkres: Lamelová spojka">
+            <img src="vykresy/nahledy/lamelova-spojka.jpg" alt="Náhled výkresu Lamelová spojka" loading="lazy" width="900" height="636">
+          </button>
+          <div class="dwg-body">
+            <h3>Lamelová spojka</h3>
+            <div class="dwg-type">výkres sestavy · 2 strany</div>
+            <p>Řez A-A, detailní pohledy, rozložený pohled a kusovník s 15 položkami.</p>
+            <dl class="dwg-meta">
+            <dt>Měřítko</dt><dd>1:1 (pohledy 1:2, detaily 2:1)</dd>
+            <dt>Formát</dt><dd>A2</dd>
+            <dt>Software</dt><dd>SolidWorks</dd>
+            <dt>Datum</dt><dd>10/2026</dd>
+            </dl>
+            <button class="btn btn-sm" type="button" data-pdf="vykresy/lamelova-spojka.pdf" data-title="Lamelová spojka">Zobrazit výkres</button>
           </div>
-    <div class="stat-divider"></div>
-    <div class="stat-item">
-      <div class="stat-num">3<span>×</span></div>
-      <div class="stat-label">Praxe v provozu</div>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="stat-item">
-      <div class="stat-num">CSWP</div>
-      <div class="stat-label">Certifikát 2025</div>
-    </div>
-  </div>
+        </article>
+        <article class="dwg">
+          <button class="dwg-thumb" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky" aria-label="Zobrazit výkres: Hřídel do cirkulárky">
+            <img src="vykresy/nahledy/hridel-do-cirkularky.jpg" alt="Náhled výkresu Hřídel do cirkulárky" loading="lazy" width="900" height="636">
+          </button>
+          <div class="dwg-body">
+            <h3>Hřídel do cirkulárky</h3>
+            <div class="dwg-type">sestava, výrobní výkres, výpočty · 5 stran</div>
+            <p>Sestava hřídele s pilovým kotoučem a řemenicí, výrobní výkres hřídele a výpočty: minimální průměr hřídele, drážka pro pero, tepelné prodloužení a řemenový převod pro motor 5,5 kW.</p>
+            <dl class="dwg-meta">
+            <dt>Měřítko</dt><dd>sestava 1:2, hřídel 1:1</dd>
+            <dt>Materiál</dt><dd>11 600</dd>
+            <dt>Software</dt><dd>PTC Creo</dd>
+            <dt>Datum</dt><dd>03/2026</dd>
+            </dl>
+            <button class="btn btn-sm" type="button" data-pdf="vykresy/hridel-do-cirkularky.pdf" data-title="Hřídel do cirkulárky">Zobrazit výkres</button>
+          </div>
+        </article>
+        <article class="dwg">
+          <button class="dwg-thumb" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec" aria-label="Zobrazit výkres: Svařenec">
+            <img src="vykresy/nahledy/svarenec.jpg" alt="Náhled výkresu Svařenec" loading="lazy" width="900" height="636">
+          </button>
+          <div class="dwg-body">
+            <h3>Svařenec</h3>
+            <div class="dwg-type">svařovaná konstrukce · 6 stran</div>
+            <p>Výkres svařence, výrobní výkresy tří plechových dílů a pevnostní kontrola obvodového a bočního svaru (MIG).</p>
+            <dl class="dwg-meta">
+            <dt>Měřítko</dt><dd>1:1 (spodní deska 2:1)</dd>
+            <dt>Formát</dt><dd>A3, A4</dd>
+            <dt>Materiál</dt><dd>S235JRG1</dd>
+            <dt>Software</dt><dd>SolidWorks</dd>
+            <dt>Datum</dt><dd>09/2026</dd>
+            </dl>
+            <button class="btn btn-sm" type="button" data-pdf="vykresy/svarenec.pdf" data-title="Svařenec">Zobrazit výkres</button>
+          </div>
+        </article>
+        <article class="dwg">
+          <button class="dwg-thumb" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice" aria-label="Zobrazit výkres: Řemenice">
+            <img src="vykresy/nahledy/remenice.jpg" alt="Náhled výkresu Řemenice" loading="lazy" width="900" height="636">
+          </button>
+          <div class="dwg-body">
+            <h3>Řemenice</h3>
+            <div class="dwg-type">výrobní výkres součásti · 1 strana</div>
+            <p>Třídrážková řemenice pro klínové řemeny profilu A. Řez, detail drážky, tolerance, drsnosti a házení.</p>
+            <dl class="dwg-meta">
+            <dt>Měřítko</dt><dd>1:2</dd>
+            <dt>Formát</dt><dd>A3</dd>
+            <dt>Materiál</dt><dd>S355J2 (11 523)</dd>
+            <dt>Software</dt><dd>SolidWorks</dd>
+            <dt>Datum</dt><dd>01/2026</dd>
+            </dl>
+            <button class="btn btn-sm" type="button" data-pdf="vykresy/remenice.pdf" data-title="Řemenice">Zobrazit výkres</button>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <div class="scroll-hint">
-    <span class="scroll-dot"></span>
-    Scrollovat dolů
-  </div>
+    <!-- VZDĚLÁNÍ -->
+    <section id="vzdelani">
+      <h2>Vzdělání</h2>
+
+      <div class="entry">
+        <div class="when">2024 – <span class="now">dosud</span></div>
+        <div>
+          <h3>Vyšší odborná škola a Střední průmyslová škola Jičín</h3>
+          <div class="where">Strojírenství – 3D design a CNC</div>
+          <p>Návrh strojů a mechanických systémů, provoz CNC strojů a jejich programování. Teorie i praxe.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2020 – 2024</div>
+        <div>
+          <h3>Gymnázium, SOŠ a SZŠ Jilemnice</h3>
+          <div class="where">Osmileté všeobecné gymnázium</div>
+          <p>Široký základ z matematiky, přírodních věd, humanitních předmětů a jazyků. Pak jsem se rozhodl pro technický směr a přešel na průmyslovku.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- KURZY -->
+    <section id="kurzy">
+      <h2>Kurzy a certifikáty</h2>
+
+      <div class="entry">
+        <div class="when">01/2026</div>
+        <div>
+          <h3>Řidičské oprávnění skupiny B</h3>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">12/2025</div>
+        <div class="cert">
+          <div>
+            <h3>CSWP – Certified SOLIDWORKS Professional</h3>
+            <p>Zkouška potvrzující pokročilé dovednosti v SolidWorks: díly, sestavy, výkresy.</p>
+            <small>QR kód vede na ověření certifikátu.</small>
+          </div>
+          <img src="./CSWP.png" alt="QR kód pro ověření certifikátu CSWP">
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">2024 – 2026<br>(říjen–duben)</div>
+        <div>
+          <h3>Kurz vaření evropské a asijské kuchyně</h3>
+          <p>Základy vaření, od rohlíků přes italskou pizzu až po polévku Pho Bo.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="when">01/2023</div>
+        <div>
+          <h3>Workshop Faketicky – A-filmteens</h3>
+          <p>Techniky a přístupy k filmovému natáčení, praktická cvičení i přednášky.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOVEDNOSTI -->
+    <section id="dovednosti">
+      <h2>Dovednosti</h2>
+      <table class="skills">
+        <tr>
+          <th>CAD</th>
+          <td><b>SolidWorks</b> – středně pokročilý (CSWP). <b>PTC Creo</b> a <b>Advance Steel</b> – základy, výrobní dokumentace strojních součástí. Jednodušší věci i v Tinkercadu.</td>
+        </tr>
+        <tr>
+          <th>CAM a CNC</th>
+          <td><b>SinuTrain</b> (Siemens, ShopTurn) a <b>SolidCAM</b> – střední znalost. Z praxe obsluha CNC frézky a řídicí systém Heidenhain.</td>
+        </tr>
+        <tr>
+          <th>3D tisk</th>
+          <td>Příprava modelů, tisk a opravy tiskáren <b>Průša Mini</b> a <b>Bambu Lab X1 Carbon</b>.</td>
+        </tr>
+        <tr>
+          <th>Měření</th>
+          <td>Mikrometry, kalibry, kontrola podle výkresu.</td>
+        </tr>
+        <tr>
+          <th>Kancelář</th>
+          <td>Word, Excel (základy), ERP systém Byznys.</td>
+        </tr>
+        <tr>
+          <th>AI nástroje</th>
+          <td>Běžně pracuji s ChatGPT, Google Gemini a Claude.</td>
+        </tr>
+        <tr>
+          <th>Ostatní</th>
+          <td>Umím komunikovat se zákazníky. Rychle se učím nové věci a z chyb se poučím bez paniky.</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- FILM -->
+    <section id="film">
+      <h2>Filmy a recenze</h2>
+      <div class="film-text">
+        <p>Od malička mě bavilo psát a skládat slova do ucelených textů. Na intru jsem propadl filmům a seriálům a začal psát vlastní recenze na ČSFD. Nejde mi o sbírání bodů, chci, aby text měl nějakou přidanou hodnotu, ať už vtipem, nebo detaily, a třeba někoho navedl k filmu, který by jinak minul.</p>
+        <p>Vyzkoušel jsem si i druhou stranu: ve škole jsem natočil krátký film a v lednu 2023 jsem byl na workshopu Faketicky od A-filmteens.</p>
+      </div>
+      <ul class="links">
+        <li><a href="https://www.csfd.cz/uzivatel/963278-arecuk" target="_blank" rel="noopener"><span>Profil na ČSFD</span><span>arecuk ↗</span></a></li>
+        <li><a href="https://www.csfd.cz/film/1846378-za-tajemnymi-misty/prehled/" target="_blank" rel="noopener"><span>Můj krátký film <em>Za tajemnými místy</em></span><span>csfd.cz ↗</span></a></li>
+      </ul>
+    </section>
+
+    <!-- AKTIVITY -->
+    <section id="aktivity">
+      <h2>Aktivity a dobrovolnictví</h2>
+      <ul class="plain">
+        <li><b>Skaut</b> – sedm let v oddíle, akce jako Obrok, Žirafa a další.</li>
+        <li><b>Srandahry</b> – opakovaně jsem pomáhal s organizací a přípravou her.</li>
+        <li><b>HBH – Hry bez hranic</b> – dlouhodobě, prodej ve stánku a práce na stanovištích.</li>
+        <li><b>Čistá řeka Jizera</b> – sběr odpadu kolem řeky.</li>
+        <li><b>ČMELÁK</b> – několikrát údržba louky na podporu biodiverzity.</li>
+        <li><b>100 let jilemnické nemocnice</b> – příprava a výzdoba areálu na oslavy.</li>
+        <li><b>SKI Jilemnice</b> – pět let tréninků a závodů v běžeckém lyžování.</li>
+        <li><b>Třídní web</b> – správa a obsah webu comamezaukoly.kvalitne.cz.</li>
+        <li><b>Podcasty</b> – poslouchám hlavně politiku, vědu, byznys a stavebnictví.<br><a class="btn btn-sm" href="podcasty.html" style="margin-top:8px">Seznam podcastů, které poslouchám →</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Zájmy</h2>
+      <div class="cols">
+        <ul class="plain">
+          <li><b>Kolo</b> – rád objevuji nové trasy.</li>
+          <li><b>Lyže</b> – běžky po Krkonoších, sjezdovky pro radost.</li>
+          <li><b>Lední hokej</b></li>
+        </ul>
+        <ul class="plain">
+          <li><b>Filmy a seriály</b> – viz výše.</li>
+          <li><b>Deskové a počítačové hry</b></li>
+          <li><b>Vaření a pečení</b></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
 </div>
 
-<hr class="full-divider">
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-header fade-in">
-    <span class="section-num">01 / Praxe</span>
-    <h2>Pracovní zkušenosti</h2>
-    <div class="section-line"></div>
-  </div>
-
-  <div class="timeline">
-
-    <div class="timeline-item fade-in">
-      <div class="timeline-meta">
-        <div class="timeline-date">Květen 2026</div>
-        <div class="timeline-company">JINOVA, s.r.o.</div>
-      </div>
-      <div class="timeline-content">
-        <h3>Pracovník na odborné praxi</h3>
-        <div class="role-sub">CNC obráběcí centrum</div>
-        <p>Dvoutýdenní odborná praxe přímo v CNC provozu — obsluha a nastavování frézovacích center, kontrola rozměrů dle výkresové dokumentace, spolupráce s technologickým oddělením.</p>
-        <ul class="task-list">
-          <li>Obsluha a nastavování CNC frézovacích center</li>
-          <li>Kontrola rozměrů výrobků dle výkresové dokumentace</li>
-          <li>Spolupráce s technologickým oddělením</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="timeline-item fade-in">
-      <div class="timeline-meta">
-        <div class="timeline-date">Srpen 2025</div>
-        <div class="timeline-company">JINOVA, s.r.o.</div>
-      </div>
-      <div class="timeline-content">
-        <h3>Operátor CNC frézky</h3>
-        <div class="role-sub">Operátor & administrativní podpora</div>
-        <p>Letní brigáda v průmyslovém provozu — od fyzické práce u stroje až po administrativní agendu v systému Byznys ERP.</p>
-        <ul class="task-list">
-          <li>Upevňování obrobků a čtení výkresové dokumentace</li>
-          <li>Kontrola a měření výrobků mikrometry a kalibry</li>
-          <li>Upínání nástrojů a příprava programu pro spuštění CNC frézky</li>
-          <li>Zápis pracovních výkazů do systému Byznys</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="timeline-item fade-in">
-      <div class="timeline-meta">
-        <div class="timeline-date">Červenec 2024</div>
-        <div class="timeline-company">DELFI REHAB spol. s r.o.</div>
-      </div>
-      <div class="timeline-content">
-        <h3>Pracovník údržby a výroby</h3>
-        <div class="role-sub">Výroba & Údržba</div>
-        <ul class="task-list">
-          <li>Natírání a broušení povrchů</li>
-          <li>Manipulace s materiálem a řezání polotovarů</li>
-          <li>Kontrola a měření výrobků</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="timeline-item fade-in">
-      <div class="timeline-meta">
-        <div class="timeline-date">Srp. 2024 & Čvc. 2025</div>
-        <div class="timeline-company">AGROJILM, s.r.o.</div>
-      </div>
-      <div class="timeline-content">
-        <h3>Technický pracovník</h3>
-        <div class="role-sub">Údržba & stavba ohradníků</div>
-        <p>Práce v zemědělském provozu — od stavby elektrických ohradníků pro živočišnou výrobu až po práci s motorovou pilou a křovinořezem.</p>
-        <ul class="task-list">
-          <li>Stavba a oprava elektrických ohradníků</li>
-          <li>Štípání dřeva, práce s křovinořezem (struna i mačeta)</li>
-          <li>Kácení a pořez stromů motorovou pilou včetně údržby</li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<hr class="full-divider">
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-header fade-in">
-    <span class="section-num">02 / Dovednosti</span>
-    <h2>Co umím</h2>
-    <div class="section-line"></div>
-  </div>
-
-  <!-- CSWP cert banner -->
-  <div class="cert-banner fade-in">
-      <div class="cert-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
-      </div>
-      <div class="cert-info">
-        <h3>Certifikát CSWP</h3>
-        <p>Certified SOLIDWORKS Professional — potvrzuje znalost CAD softwaru SolidWorks pro návrh dílů, sestavy a technické výkresy.</p>
-        <span class="cert-date">Prosinec 2025</span>
-      </div>
-      <div style="margin-left: auto; background: #fff; padding: 6px; border-radius: 8px; flex-shrink: 0;">
-          <img src="./CSWP.png" alt="Ověření CSWP" style="width: 80px; height: 80px; display: block;">
-      </div>
-    </div>
-
-  <div class="skills-grid">
-
-    <div class="skill-card fade-in">
-      <div class="skill-card-icon">
-        <svg viewBox="0 0 24 24"><path d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></svg>
-      </div>
-      <h3>SolidWorks</h3>
-      <div class="skill-level">Středně pokročilý · CSWP</div>
-      <p>Návrh dílů, technické výkresy, sestavy. Certifikace CSWP z prosince 2025.</p>
-    </div>
-
-    <div class="skill-card fade-in">
-      <div class="skill-card-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
-      </div>
-      <h3>CNC Frézování</h3>
-      <div class="skill-level">Praktické zkušenosti z provozu</div>
-      <p>Obsluha a nastavování CNC frézovacích center, čtení výkresové dokumentace a upínání nástrojů. Zkušenosti z praxe s řídicím systémem Heidenhain a základy programování v ShopTurn.</p>
-    </div>
-
-    <div class="skill-card fade-in">
-      <div class="skill-card-icon">
-        <svg viewBox="0 0 24 24"><path d="M6.429 9.75L2.25 12l4.179 2.25m0-4.5l5.571 3 5.571-3m-11.142 0L2.25 7.5 12 2.25l9.75 5.25-4.179 2.25m0 0L21.75 12l-4.179 2.25m0 0l4.179 2.25L12 21.75 2.25 16.5l4.179-2.25m11.142 0l-5.571 3-5.571-3"/></svg>
-      </div>
-      <h3>Creo Parametric</h3>
-      <div class="skill-level">Základní znalosti</div>
-      <p>Návrh strojních součástí v CAD prostředí PTC Creo Parametric.</p>
-    </div>
-
-    <div class="skill-card fade-in">
-      <div class="skill-card-icon">
-        <svg viewBox="0 0 24 24"><path d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>
-      </div>
-      <h3>3D Tisk</h3>
-      <div class="skill-level">Příprava, tisk & opravy</div>
-      <p>Příprava modelů pro tisk, samotný tisk a opravy 3D tiskáren Průša Mini a BambuLAB X1 Carbon.</p>
-    </div>
-
-    <div class="skill-card fade-in">
-          <div class="skill-card-icon">
-            <svg viewBox="0 0 24 24"><path d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5"/></svg>
-          </div>
-          <h3>Byznys ERP & MS Office</h3>
-          <div class="skill-level">Kancelářské & IT nástroje</div>
-          <p>Zápis výkazů v systému Byznys ERP. Tvorba dokumentů a tabulek v MS Word a Excel.</p>
-        </div>
-
-        <div class="skill-card fade-in">
-          <div class="skill-card-icon">
-            <svg viewBox="0 0 24 24"><path d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/></svg>
-          </div>
-          <h3>AI nástroje</h3>
-          <div class="skill-level">Produktivní využití v praxi</div>
-          <p>Praktická práce s nástroji ChatGPT, Google Gemini a Claude — využití pro efektivizaci práce a zvýšení osobní produktivity.</p>
-        </div>
-
-  </div>
-
-  <!-- Languages & soft skills -->
-  <div style="margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px;" class="fade-in">
-    <div>
-      <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 16px; letter-spacing: -0.01em;">Jazyky</h3>
-      <div style="display: flex; flex-direction: column; gap: 12px;">
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-size: 14px; color: var(--text2);">Čeština</span>
-          <span style="font-size: 12px; color: var(--orange); font-weight: 500; font-family: 'Space Grotesk', sans-serif;">Rodilý mluvčí</span>
-        </div>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-size: 14px; color: var(--text2);">Angličtina</span>
-          <span style="font-size: 12px; color: var(--text3); font-weight: 500; font-family: 'Space Grotesk', sans-serif;">B1</span>
-        </div>
-        <div style="display: flex; justify-content: space-between; align-items: center;">
-          <span style="font-size: 14px; color: var(--text2);">Němčina</span>
-          <span style="font-size: 12px; color: var(--text3); font-weight: 500; font-family: 'Space Grotesk', sans-serif;">A1</span>
-        </div>
-      </div>
-    </div>
-    <div>
-      <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 16px; letter-spacing: -0.01em;">Měkké dovednosti</h3>
-      <div class="hobby-grid" style="gap: 8px;">
-        <span class="hobby-pill" style="padding: 7px 14px; font-size: 13px;">Rychlá adaptace</span>
-        <span class="hobby-pill" style="padding: 7px 14px; font-size: 13px;">Týmová spolupráce</span>
-        <span class="hobby-pill" style="padding: 7px 14px; font-size: 13px;">Analytické myšlení</span>
-        <span class="hobby-pill" style="padding: 7px 14px; font-size: 13px;">Zodpovědnost</span>
-        <span class="hobby-pill" style="padding: 7px 14px; font-size: 13px;">Komunikace</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="full-divider">
-
-<!-- EDUCATION -->
-<section id="education">
-  <div class="section-header fade-in">
-    <span class="section-num">03 / Vzdělání</span>
-    <h2>Vzdělání</h2>
-    <div class="section-line"></div>
-  </div>
-
-  <div class="edu-cards">
-    <div class="edu-card fade-in">
-      <div class="year">2024 — současnost</div>
-      <h3>VOŠ a SPŠ Jičín</h3>
-      <div class="field">Strojírenství — Programování CNC strojů</div>
-      <p>Studium zaměřené na strojírenství včetně návrhu strojů, mechanických systémů, provozu CNC strojů a jejich programování. Praktické i teoretické aspekty oboru.</p>
-    </div>
-    <div class="edu-card fade-in">
-      <div class="year">2020 — 2024</div>
-      <h3>Gymnázium SOŠ a SZŠ Jilemnice</h3>
-      <div class="field">Všeobecné gymnázium</div>
-      <p>Všeobecné gymnázium s širokým základem v matematice, přírodních vědách, humanitních oborech a jazycích. V průběhu studia jsem se rozhodl pro technický směr a přestoupil na průmyslovou školu.</p>
-    </div>
-  </div>
-</section>
-
-<hr class="full-divider">
-
-<!-- FILM -->
-<section id="film">
-  <div class="section-header fade-in">
-    <span class="section-num">04 / Film</span>
-    <h2>Film & seriály</h2>
-    <div class="section-line"></div>
-  </div>
-
-  <div class="film-block">
-      <div class="film-text fade-in">
-            <p>Od malička mě bavilo psát a skládat slova do ucelených textů. Na intru jsem propadl světu filmů a seriálů a začal psát vlastní recenze na ČSFD. Nesnažím se o umělé sbírání bodů, jde mi hlavně o to předat v textech nějakou přidanou hodnotu — ať už vtipem, nebo detaily — a inspirovat ostatní k objevování audiovizuální tvorby.</p>
-            <p>Nezůstal jsem ale jen u sledování. V rámci školy jsem si vyzkoušel i samotnou tvorbu a vytvořil vlastní krátkometrážní film. V lednu 2023 jsem navíc absolvoval filmařský <em>Workshop Faketicky od A-filmteens</em>, zaměřený na techniky natáčení.</p>
-            <a href="https://www.csfd.cz/uzivatel/963278-arecuk" target="_blank" rel="noopener" class="csfd-badge">
-        <div style="width: 40px; height: 40px; border-radius: 8px; background: var(--orange-dim); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.8"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M3 8a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z"/></svg>
-        </div>
-        <div class="csfd-label">
-          <span class="csfd-title">Profil na ČSFD</span>
-          <span class="csfd-sub">csfd.cz / arecuk</span>
-        </div>
-        <span class="csfd-arrow">→</span>
-      </a>
-    </div>
-
-      <div class="film-visual fade-in">
-            <a href="https://www.csfd.cz/uzivatel/963278-arecuk/recenze/" target="_blank" rel="noopener" class="film-cell">
-              <svg viewBox="0 0 24 24"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></svg>
-              Recenze
-            </a>
-
-            <a href="https://www.csfd.cz/uzivatel/963278-arecuk/oblibene/filmy-serialy-a-porady/" target="_blank" rel="noopener" class="film-cell">
-              <svg viewBox="0 0 24 24"><path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>
-              Oblíbené<br>filmy / seriály
-            </a>
-
-            <a href="podcasty.html" class="film-cell">
-              <svg viewBox="0 0 24 24"><path d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/></svg>
-              Oblíbené podcasty
-            </a>
-
-            <a href="https://www.csfd.cz/film/1846378-za-tajemnymi-misty/prehled/" target="_blank" rel="noopener" class="film-cell">
-              <svg viewBox="0 0 24 24"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M3 8a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z"/></svg>
-              Můj krátký film
-            </a>
-          </div>
-    </div>
-  </div>
-</section>
-
-<hr class="full-divider">
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-header fade-in">
-    <span class="section-num">05 / Kontakt</span>
-    <h2>Kontakt & aktivity</h2>
-    <div class="section-line"></div>
-  </div>
-
-  <div class="contact-grid">
-    <div class="contact-info fade-in">
-      <p>Hledáte šikovného studenta na praxi nebo brigádu? Jsem k dispozici — nebojím se práce, učím se rychle a mám chuť do toho.</p>
-      <div class="contact-items">
-        <a href="tel:731639882" class="contact-item">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-          </div>
-          <div class="contact-item-text">
-            <div class="ci-label">Telefon</div>
-            <div class="ci-value">731 639 882</div>
-          </div>
-        </a>
-        <a href="mailto:jindrich@kucera.top" class="contact-item">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24"><path d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
-          </div>
-          <div class="contact-item-text">
-            <div class="ci-label">E-mail</div>
-            <div class="ci-value">jindrich@kucera.top</div>
-          </div>
-        </a>
-        <a href="https://www.linkedin.com/in/jind%C5%99ich-ku%C4%8Dera/" target="_blank" rel="noopener" class="contact-item">
-                  <div class="contact-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                  </div>
-                  <div class="contact-item-text">
-                    <div class="ci-label">LinkedIn</div>
-                    <div class="ci-value">Jindřich Kučera</div>
-                  </div>
-                </a>
-        <div class="contact-item" style="cursor: default;">
-          <div class="contact-icon">
-            <svg viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
-          </div>
-          <div class="contact-item-text">
-            <div class="ci-label">Adresa</div>
-            <div class="ci-value">Jilemnice, Liberecký kraj</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="contact-extra fade-in">
-      <h3>Mimoškolní aktivity</h3>
-      <ul class="activity-list">
-        <li><strong style="color: var(--text);">Skaut</strong> — 7 let aktivní účasti, přihazování rukou u akcí jako Obrok a Žirafa</li>
-        <li><strong style="color: var(--text);">HBH – Hry bez hranic</strong> — pomoc s organizací a obsluhou stánků a stanovišť</li>
-        <li><strong style="color: var(--text);">Čistá řeka Jizera</strong> — sběr odpadu a péče o řeku</li>
-        <li><strong style="color: var(--text);">ČMELÁK</strong> — opakovaná pomoc s údržbou louky pro podporu biodiverzity</li>
-        <li><strong style="color: var(--text);">Správa třídního webu</strong> — comamezaukoly.kvalitne.cz</li>
-        <li><strong style="color: var(--text);">SKI Jilemnice</strong> — 5 let závodního běžeckého lyžování</li>
-      </ul>
-
-      <div style="margin-top: 32px;">
-        <h3>Zájmy</h3>
-        <div class="hobby-grid" style="margin-top: 14px;">
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M3.75 19.5l16.5-9L3.75 4.5v15zm0 0"/></svg>
-            Filmy & seriály
-          </span>
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3"/></svg>
-            Lední hokej
-          </span>
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M10.5 6a7.5 7.5 0 107.5 7.5h-7.5V6z"/><path d="M13.5 10.5H21A7.5 7.5 0 0013.5 3v7.5z"/></svg>
-            Sjezdové lyžování
-          </span>
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
-            Deskové & PC hry
-          </span>
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.87c1.355 0 2.697.055 4.024.165C17.155 8.51 18 9.473 18 10.608v2.513m-3-4.87v-1.5m-6 4.87v1.5m0 0c0 1.136.845 2.098 1.976 2.192.327.027.654.05.98.067M9 15.75l-.975 1.5m0 0C7.186 18.28 6.39 19.5 5.25 19.5a1.5 1.5 0 01-1.5-1.5M9 15.75h6m-6 0v-1.5m6 1.5l.975 1.5m0 0c.838 1.03 1.634 2.25 2.775 2.25a1.5 1.5 0 001.5-1.5m-5.25-.75v-1.5"/></svg>
-            Vaření & pečení
-          </span>
-          <span class="hobby-pill">
-            <svg viewBox="0 0 24 24"><path d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/></svg>
-            Podcasty
-          </span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer>
-    <p style="color: var(--text3);">Jilemnice · nar. prosinec 2008</p>
-  <span class="footer-name">Jindřich Kučera</span>
+  <span>Jindřich Kučera · Jilemnice</span>
+  <span>aktualizováno 11/2026</span>
 </footer>
 
-<script>
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
+  <div class="lb-bar">
+    <span class="lb-title" id="lb-title"></span>
+    <div class="lb-tools">
+      <button class="btn btn-sm" type="button" data-zoom="out" aria-label="Oddálit">−</button>
+      <span class="lb-zoom" id="lb-zoom">100 %</span>
+      <button class="btn btn-sm" type="button" data-zoom="in" aria-label="Přiblížit">+</button>
+      <button class="btn btn-sm" type="button" data-zoom="fit">Na šířku</button>
+      <a class="btn btn-sm" id="lb-dl" href="#" download>Stáhnout PDF</a>
+      <button class="btn btn-sm" type="button" id="lb-close">Zavřít ✕</button>
+    </div>
+  </div>
+  <div class="lb-body" id="lb-body"></div>
+</div>
 
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+<script>
+(function () {
+  var PDFJS = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+  var lb = document.getElementById('lb');
+  var body = document.getElementById('lb-body');
+  var titleEl = document.getElementById('lb-title');
+  var zoomEl = document.getElementById('lb-zoom');
+  var dl = document.getElementById('lb-dl');
+  var closeBtn = document.getElementById('lb-close');
+  var libPromise = null, doc = null, zoom = 1, fitScale = 1, gen = 0, lastFocus = null;
+
+  function loadLib() {
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    if (!libPromise) {
+      libPromise = new Promise(function (res, rej) {
+        var s = document.createElement('script');
+        s.src = PDFJS + 'pdf.min.js';
+        s.onload = function () {
+          window.pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.js';
+          res(window.pdfjsLib);
+        };
+        s.onerror = function () { libPromise = null; rej(); };
+        document.head.appendChild(s);
+      });
+    }
+    return libPromise;
+  }
+
+  function msg(t) { body.innerHTML = '<div class="lb-msg">' + t + '</div>'; }
+
+  function render() {
+    if (!doc) return;
+    var my = ++gen;
+    var scale = fitScale * zoom;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    zoomEl.textContent = Math.round(zoom * 100) + ' %';
+    var wrap = document.createElement('div');
+    wrap.className = 'lb-pages';
+    var chain = Promise.resolve();
+    for (var i = 1; i <= doc.numPages; i++) {
+      (function (n) {
+        chain = chain.then(function () {
+          if (my !== gen) return;
+          return doc.getPage(n).then(function (page) {
+            if (my !== gen) return;
+            var vp = page.getViewport({ scale: scale * dpr });
+            var c = document.createElement('canvas');
+            c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+            c.style.width = Math.floor(vp.width / dpr) + 'px';
+            c.style.height = Math.floor(vp.height / dpr) + 'px';
+            wrap.appendChild(c);
+            if (n === 1) { body.innerHTML = ''; body.appendChild(wrap); }
+            return page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+          });
+        });
+      })(i);
+    }
+  }
+
+  function computeFit() {
+    return doc.getPage(1).then(function (p) {
+      var vp = p.getViewport({ scale: 1 });
+      var avail = body.clientWidth - (window.innerWidth < 860 ? 24 : 48);
+      fitScale = Math.max(0.2, avail / vp.width);
+    });
+  }
+
+  function open(src, title) {
+    lastFocus = document.activeElement;
+    titleEl.textContent = title;
+    dl.href = src;
+    dl.setAttribute('download', src.split('/').pop());
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    closeBtn.focus();
+    doc = null; zoom = 1;
+    msg('Načítám výkres…');
+    loadLib()
+      .then(function (lib) { return lib.getDocument(src).promise; })
+      .then(function (d) { doc = d; return computeFit(); })
+      .then(render)
+      .catch(function () {
+        body.innerHTML = '<iframe src="' + src + '#view=FitH" title="' + title + '"></iframe>';
+        zoomEl.textContent = '';
+      });
+  }
+
+  function close() {
+    gen++;
+    lb.hidden = true;
+    document.body.classList.remove('lb-open');
+    body.innerHTML = '';
+    if (doc) { doc.destroy(); doc = null; }
+    if (lastFocus) lastFocus.focus();
+  }
+
+  function setZoom(z) { zoom = Math.min(4, Math.max(0.5, z)); render(); }
+
+  document.querySelectorAll('[data-pdf]').forEach(function (el) {
+    el.addEventListener('click', function () { open(el.getAttribute('data-pdf'), el.getAttribute('data-title')); });
+  });
+  closeBtn.addEventListener('click', close);
+  lb.querySelectorAll('[data-zoom]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var a = b.getAttribute('data-zoom');
+      if (a === 'in') setZoom(zoom * 1.25);
+      else if (a === 'out') setZoom(zoom / 1.25);
+      else setZoom(1);
+    });
+  });
+  body.addEventListener('click', function (e) { if (e.target === body) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === '+' || e.key === '=') setZoom(zoom * 1.25);
+    else if (e.key === '-') setZoom(zoom / 1.25);
+    else if (e.key === 'Tab') {
+      var f = lb.querySelectorAll('button, a[href]');
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  body.addEventListener('wheel', function (e) {
+    if (!doc || !(e.ctrlKey || e.metaKey)) return;
+    e.preventDefault();
+    setZoom(e.deltaY < 0 ? zoom * 1.1 : zoom / 1.1);
+  }, { passive: false });
+  var rt;
+  window.addEventListener('resize', function () {
+    if (lb.hidden || !doc) return;
+    clearTimeout(rt);
+    rt = setTimeout(function () { computeFit().then(render); }, 200);
+  });
+})();
 </script>
 
 </body>
